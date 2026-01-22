@@ -1,8 +1,8 @@
-## Overview
+## Feature Overview
 
 lorem ipsum
 
-## Goals:
+## Technical Setup for the Event
 
 lorem ipsum
 
@@ -10,19 +10,20 @@ lorem ipsum
 - lorem
 - ipsum
 ---
-
 ## Development Guide
-
-lorem ipsum
 Link to Develop Doc
+
+### Prerequisites
+lorem ipsum
+
+### Reference Example
 
 ---
 
-## Ideas to enhance your BO and further testing
+## Feature enhancement ideas
 
 - lorem
 - ipsum
 
-## FAQ:
-
+## Feedback
 - lorem ipsum
