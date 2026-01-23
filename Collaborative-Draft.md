@@ -2,7 +2,7 @@
 
 The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft-instance of an entity, similar to co-working experiences one might be already accustomed to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
 
-The purpose of the guide is provide you with basic information on how to include the **Collaborative Draft** feature in a RAP _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator. The fo
+The purpose of the guide is provide you with basic information on how to include the **Collaborative Draft** feature in a RAP _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
 You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
 
@@ -14,9 +14,9 @@ You will also be provided with some pointers and ideas on how to expand your BO 
 - Participants work within their respective development packages and are strongly encouraged to create sub-packages for each feature they chose to try out
 
 ## Resources
-- Reference Scenario on GitHub / in the System
-- Documentation for the ABAP RESTful Application Programming Model on the SAP Help Portal
-- ABAP Cheat Sheets
+- [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System
+- [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
+- [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
 
 ---
@@ -64,8 +64,9 @@ If you get stuck or need a reference point, you may always refer to this simple 
 
 ## Feature enhancement ideas
 
-- lorem
-- ipsum
+- Combine Collaborative Draft with other features showcased in this CodeJam, for example, add Recommendations to your BO
+- Add Event-driven Side Effects to your BO, another feature that makes use of a WebSocket-connection
+- 
 
 ## Feedback
 - Feedback concerning the respective Features can be addressed via [GitHub issues](./../../issues) in this repository
