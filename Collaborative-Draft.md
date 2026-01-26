@@ -60,7 +60,7 @@ Once again, launch the Fiori Elements App Preview from the Service Binding artif
 
 ### Reference Scenario
 
-If you get stuck or need a reference point, you may always refer to this simple Reference Scenario already present in the ABAP System, showcasing the Collaborative Draft feature.
+If you get stuck or need a reference point, you may always refer to this >>simple Reference Scenario<< (insert link) already present in the ABAP System, showcasing the Collaborative Draft feature.
 
 ---
 
