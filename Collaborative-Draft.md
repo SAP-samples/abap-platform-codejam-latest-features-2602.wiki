@@ -18,6 +18,7 @@ You will also be provided with some pointers and ideas on how to expand your BO 
 - [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
 - [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
+- The RAP Experts present at the event, get in touch! 
 
 ---
 ## Development Guide
@@ -69,5 +70,5 @@ If you get stuck or need a reference point, you may always refer to this simple 
 - 
 
 ## Feedback
-- Feedback concerning the respective Features can be addressed via [GitHub issues](./../../issues) in this repository
+- Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](./../../issues) in this repository
 - 
