@@ -8,12 +8,13 @@ You will also be provided with some pointers and ideas on how to expand your BO 
 
 ## Technical Setup for the Event
 
-- A dedicated ABAP System in a SAP BTP ABAP environment is prepared for this event <<adt project link>>? 
+- A dedicated ABAP System >>link to FLP<< in a SAP BTP ABAP environment is prepared for this event >>ADT Project Link<< 
 - Every participant has been assigned to a participant number
 - There are development packages for each participant number already present in the system
 - Participants work within their respective development packages and are strongly encouraged to create sub-packages for each feature they chose to try out
 
 ## Resources
+- The [CodeJam repository](./../../), including the other guides in the [Wiki](./../)
 - [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System
 - [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
 - [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
