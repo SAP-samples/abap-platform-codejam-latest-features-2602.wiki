@@ -34,7 +34,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Know your participant number, so you can identify your development package in the ABAP System
 - Up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
-### 1. Generate a draft-enabled OData V4 UI Service
+### 1. Generate a Draft-Enabled OData V4 UI Service
 
 Generate your UI Service using the [Odata UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
 
@@ -49,7 +49,7 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 >[!Note]
 > If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your Application before adding Collaborative Draft capabilities.
 
-### 2. Add Collaborative Draft capabilities to your BO
+### 2. Add Collaborative Draft Capabilities to your BO
 
 Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) for RAP on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
 
@@ -64,7 +64,7 @@ If you get stuck or need a reference point, you may always refer to this >>simpl
 
 ---
 
-## Feature enhancement ideas
+## Feature Enhancement Ideas
 
 - Combine Collaborative Draft with other features showcased in this CodeJam, for example, add Recommendations to your BO
 - Add Event-driven Side Effects to your BO, another feature that makes use of a WebSocket-connection
