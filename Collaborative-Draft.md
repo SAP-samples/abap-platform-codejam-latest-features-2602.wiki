@@ -8,7 +8,7 @@ You will also be provided with some pointers and ideas on how to expand your BO 
 
 ## Technical Setup for the Event
 
-- A dedicated ABAP System >>link to FLP<< in a SAP BTP ABAP environment is prepared for this event >>ADT Project Link<< 
+- A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in a SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
 - Every participant has been assigned to a participant number
 - There are development packages for each participant number already present in the system
 - Participants work within their respective development packages and are strongly encouraged to create sub-packages for each feature they chose to try out
@@ -72,4 +72,5 @@ If you get stuck or need a reference point, you may always refer to this >>simpl
 
 ## Feedback
 - Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](./../../issues) in this repository
-- 
+- Feel free to approach the experts and event facilitators present at any time if you see the need for a in-depth discussion
+- You will also be asked kindly to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
