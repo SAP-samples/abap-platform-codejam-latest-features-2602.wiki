@@ -1,21 +1,21 @@
 ## Feature Overview
 
-The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft-instance of an entity, similar to co-working experiences one might be already accustomed to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
+The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
 
-The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _ABAP RESTful Application Programming Model_ (RAP) _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
+The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _RAP_ _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
 You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
 
 ## Technical Setup for the Event
 
-- A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in a SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
-- Every participant has been assigned to a participant number
-- There are development packages for each participant number already present in the system
-- Participants work within their respective development packages and are strongly encouraged to create sub-packages for each feature they chose to try out
+- A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
+- You have been assigned to a participant number
+- There are development packages for your number already present in the system
+- You can work within your respective development packages and you are strongly encouraged to create sub-packages for each feature you choose to try out
 
 ## Resources
 - The [CodeJam repository](./../../), including the other guides in the [Wiki](./../)
-- [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System
+- [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System: _/DMO/FLIGHT_
 - [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
 - [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
@@ -36,7 +36,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
-Generate your UI Service using the [Odata UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
 
 The goal is to...
 - generate a draft-enabled RAP BO,
@@ -47,13 +47,13 @@ The entities and data fields you want to use for your application are entirely u
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
 >[!Note]
-> If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your Application before adding Collaborative Draft capabilities.
+> If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Collaborative Draft capabilities.
 
 ### 2. Add Collaborative Draft Capabilities to your BO
 
-Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) for RAP on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
+Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
 
-Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify, that the UI Service works end-to-end as expected and experience the Collaborative Draft in action.
+Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
 
 > [!Tip]
 > What about inviting other participants or the experts present in the session to collaborate with you on a draft?
@@ -72,5 +72,5 @@ If you get stuck or need a reference point, you may always refer to this >>simpl
 
 ## Feedback
 - Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](./../../issues) in this repository
-- Feel free to approach the experts and event facilitators present at any time if you see the need for a in-depth discussion
+- Feel free to approach the experts and event facilitators present at any time if you see the need for an in-depth discussion
 - You will also be asked kindly to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
