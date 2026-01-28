@@ -13,6 +13,8 @@ Common business scenarios for this functionality are:
 * Organizational structures (e.g. organizational hierarchy: Manager → Employee)
 * Product structures (e.g. product hierarchy: Product → Module → Component)
 
+This guide assists you in developing a hierarchy-based CDS model on an OData UI Service, which you are going to create using the _OData UI Service Generator from Scratch_.
+
 
 
 
