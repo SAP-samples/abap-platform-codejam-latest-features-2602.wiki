@@ -20,6 +20,12 @@
 ## Development Guide
 ### Prerequisites
 ### 1. Generate a Draft-Enabled OData V4 UI Service
+Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+
+The goal is to...
+
+* generate a draft-enabled RAP BO,
+* and expose it as an OData V4 UI Service.
 
 ***
 
