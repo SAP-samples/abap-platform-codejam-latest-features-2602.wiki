@@ -31,6 +31,6 @@ The goal is to...
 
 ## Feature Enhancement Ideas
 ## Feedback
-* Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](https://github.tools.sap/ABAP-for-HANA-Programming-Model/issues) in this repository
+* Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](https://github.tools.sap/ABAP-for-HANA-Programming-Model/CodeJam-2602/issues) in this repository
 * Feel free to approach the experts and event facilitators present at any time if you see the need for an in-depth discussion
 * You will also be asked kindly to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
