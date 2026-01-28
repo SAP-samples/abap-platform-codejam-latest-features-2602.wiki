@@ -1,5 +1,8 @@
 ## Feature Overview
 
+DocChat is your friend each time you need some help with documentation. You can now via Joule interact easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
+
+The purpose of this guide is provide you with basic steps on how to initialize it. 
 
 ## Technical Setup for the Event
 * A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
@@ -24,8 +27,8 @@ Generate your UI Service using the [OData UI Service from Scratch Wizard](https:
 
 The goal is to: 
 
-* generate a draft-enabled RAP BO and 
-* expose it as an OData V4 UI Service.
+* get familiar with docs 
+* use it as a helping tool when you need references to documentation 
 
 ***
 
