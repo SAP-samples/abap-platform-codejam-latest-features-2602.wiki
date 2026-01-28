@@ -18,3 +18,5 @@
 ***
 
 ## Development Guide
+### Prerequisites
+1. Generate a Draft-Enabled OData V4 UI Service
