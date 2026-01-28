@@ -1,4 +1,4 @@
-# Feature Overview
-# Technical Setup for the Event
-# Resources
-# Development Guide
+## Feature Overview
+## Technical Setup for the Event
+## Resources
+## Development Guide
