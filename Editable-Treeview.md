@@ -15,9 +15,6 @@ Common business scenarios for this functionality are:
 
 This guide assists you in developing a hierarchy-based CDS model on an OData UI Service, which you are going to create using the _OData UI Service Generator from Scratch_.
 
-
-
-
 ## Technical Setup for the Event
 * A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
 * You have been assigned to a participant number
@@ -48,6 +45,15 @@ The entities and data fields you want to use for your application are entirely u
 For example, Employee with a field manager (for parent-child relation) and some other fields like first name, last name and salary. 
 
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
+
+### 2. Add hierarchical structure to your model
+Follow the guide for [Developing Transactional Apps with Editable Treeview](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the Develop section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-with-draft-capabilities?locale=en-US) on the SAP Help Portal to add editable treeview capabilities to your model.
+
+Once again, launch the Fiori Elements App Preview from the Service Binding artefact of your now modified BO to verify that the UI service works end-to-end as expected and experience the editable treeview in action.
+
+
+### Reference Scenario
+If you get stuck or need a reference point, you may always refer to this >>Reference Scenario<< (insert link) already present in the ABAP System, showcasing the Editable Treeview feature.
 ***
 
 ## Feature Enhancement Ideas
