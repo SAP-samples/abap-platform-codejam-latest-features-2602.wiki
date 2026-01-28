@@ -1,4 +1,19 @@
 ## Feature Overview
+An editable TreeView in a SAP Fiori application bound to a RAP-based OData V4 service displays hierarchical data in a tree table layout instead of a flat table structure. This allows users to view and maintain hierarchical relationships.
+
+The editable Treeview enables users to:
+•	Expand and collapse hierarchical nodes
+•	Create new nodes within the hierarchy
+•	Modify existing nodes
+•	Delete nodes
+•	Reassign nodes to a different parent using drag-and-drop
+•	Change the position of nodes within the same hierarchy level
+
+Common business scenarios for this functionality are:
+•	Organizational structures (e.g. organizational hierarchy: Manager → Employee)
+•	Product structures (e.g. product hierarchy: Product → Module → Component)
+
+
 
 
 ## Technical Setup for the Event
