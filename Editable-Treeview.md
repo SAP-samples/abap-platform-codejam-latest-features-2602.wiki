@@ -44,6 +44,10 @@ The goal is to...
 * generate a draft-enabled RAP BO,
 * and expose it as an OData V4 UI Service.
 
+The entities and data fields you want to use for your application are entirely up to you, but to experience the Editable Treeview feature, it would make sense to have some editable data fields and a data model with a parent-child relationship.
+For example, Employee with a field manager (for parent-child relation) and some other fields like first name, last name and salary. 
+
+After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 ***
 
 ## Feature Enhancement Ideas
