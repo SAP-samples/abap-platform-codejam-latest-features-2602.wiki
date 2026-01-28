@@ -15,4 +15,6 @@
 * Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
 * The RAP Experts present at the event, get in touch!
 
+***
+
 ## Development Guide
