@@ -22,13 +22,12 @@ The purpose of this guide is provide you with basic steps on how to initialize i
 
 ## Development Guide
 ### Prerequisites
-### 1. Generate a Draft-Enabled OData V4 UI Service
-Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+### 1. Make sure that you followed the section Technical Setup for the Event, i.e know the package that is assigned for you
 
 The goal is to: 
 
 * get familiar with docs 
-* use it as a helping tool when you need references to documentation 
+* use it continuously as a helping tool when you need references to documentation 
 
 ***
 
