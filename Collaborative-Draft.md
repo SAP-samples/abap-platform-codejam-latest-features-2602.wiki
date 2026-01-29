@@ -8,8 +8,8 @@ You will also be provided with some pointers and ideas on how to expand your BO 
 
 ### Further reading
 
-- Concept documentation
-- 
+- [Concept documentation for Collaborative Draft Handling](https://help.sap.com/docs/abap-cloud/abap-rap/collaborative-draft?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal in the _Learn_ section
+- Blog Post on "[How to collaborate on an entity of a draft enabled RAP Business Object?"](https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-collaborate-on-an-entity-of-a-draft-enabled-rap-business-object/ba-p/14216444), which also provides a step-by-step guide on how to enable an existing draft-enabled RAP BO for collaborative draft
 
 ---
 ## Development Guide
@@ -20,7 +20,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### Prerequisites
 
-- Access to the AI5 ABAP System in a SAP BTP ABAP environment
+- Access to the [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home) in a SAP BTP ABAP environment
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
@@ -53,7 +53,7 @@ Once again, launch the Fiori Elements App Preview from the Service Binding artif
 
 ### Reference Scenario
 
-If you get stuck or need a reference point, you may always refer to this >>simple Reference Scenario<< (insert link) already present in the ABAP System, showcasing the Collaborative Draft feature.
+If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/businessservices/bindings/%2fdmo%2fui_travel_o4_cd?version=active&sap-client=100) in the package `/DMO/FLIGHT_COLLDRAFT`, showcasing the Collaborative Draft feature.
 
 ---
 
