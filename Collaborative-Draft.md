@@ -6,6 +6,11 @@ The purpose of the guide is provide you with basic information on how to include
 
 You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
 
+### Further reading
+
+- Concept documentation
+- 
+
 ---
 ## Development Guide
 
@@ -17,7 +22,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 - Access to the AI5 ABAP System in a SAP BTP ABAP environment
 - Know your participant number, so you can identify your development package in the ABAP System
-- Up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
+- Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
