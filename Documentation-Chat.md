@@ -1,6 +1,6 @@
 ## Feature Overview
 
-DocChat is your friend each time you need some help with documentation. You can now via Joule interact easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
+DocChat is your friend each time you need some help with public documentation on the SAP Help Portal.This capability in SAP Joule for developers, ABAP AI capabilities allows you to easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
 
 The purpose of this guide is provide you with basic steps on how to initialize it. 
 
@@ -22,7 +22,7 @@ The purpose of this guide is provide you with basic steps on how to initialize i
 
 ## Development Guide
 ### Prerequisites
-### 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e know the package and your participant number that is assigned for you
+### 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e you know the package and your participant number that is assigned for you
 ### 2. Ensure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. 
 
 The goal is to: 
@@ -30,15 +30,12 @@ The goal is to:
 * get familiar with docs 
 * use it continuously as a helping tool when you need references to documentation 
 
-### 1. Open the Joule in your package 
-### 2. Use the doc chat!
+### 1. Learn how to use the documentation chat 
 
-Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
+For general information about the documentation chat, see [Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/docchat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). 
 
-Follow the documentation about DocChat 
-## Learn: [Documentation Chat | SAP Help Portal](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/docchat)
+To start using it, follow the guide in [Using the Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/using-documentation-chat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). and start using the chat 
 
-### Develop: [Using the Documentation Chat | SAP Help Portal](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/using-documentation-chat)
 ***
 
 ## Feature Enhancement Ideas
