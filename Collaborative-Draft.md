@@ -1,6 +1,6 @@
 ## Feature Overview
 
-The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
+The _Collaborative Draft_ feature, released with 2508, enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
 
 The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _RAP_ _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
@@ -44,6 +44,9 @@ The goal is to...
 
 The entities and data fields you want to use for your application are entirely up to you, but to experience the Collaborative Draft feature, it would make sense to have some editable data fields.
 
+Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
+> Create a transactional application for a travel agency. Create a root entity for travels and a child entity for bookings. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
+
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
 >[!Note]
@@ -71,6 +74,11 @@ If you get stuck or need a reference point, you may always refer to this >>simpl
 - ...
 
 ## Feedback
+
+### Feature Feedback
 - Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](./../../issues) in this repository
 - Feel free to approach the experts and event facilitators present at any time if you see the need for an in-depth discussion
-- You will also be asked kindly to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
+
+### Event Feedback
+- You will be asked to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
+- Just chat us up directly if you see room for improvement!
