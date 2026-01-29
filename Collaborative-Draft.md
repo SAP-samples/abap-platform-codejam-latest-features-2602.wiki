@@ -6,21 +6,6 @@ The purpose of the guide is provide you with basic information on how to include
 
 You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
 
-## Technical Setup for the Event
-
-- A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
-- You have been assigned to a participant number
-- There are development packages for your number already present in the system
-- You can work within your respective development packages and you are strongly encouraged to create sub-packages for each feature you choose to try out
-
-## Resources
-- The [CodeJam repository](./../../), including the other guides in the [Wiki](./../)
-- [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System: _/DMO/FLIGHT_
-- [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
-- [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
-- Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
-- The RAP Experts present at the event, get in touch! 
-
 ---
 ## Development Guide
 
