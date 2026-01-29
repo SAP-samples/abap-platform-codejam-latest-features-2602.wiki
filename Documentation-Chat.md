@@ -22,13 +22,23 @@ The purpose of this guide is provide you with basic steps on how to initialize i
 
 ## Development Guide
 ### Prerequisites
-### 1. Make sure that you followed the section Technical Setup for the Event, i.e know the package that is assigned for you
+### 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e know the package and your participant number that is assigned for you
+### 2. Ensure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. 
 
 The goal is to: 
 
 * get familiar with docs 
 * use it continuously as a helping tool when you need references to documentation 
 
+### 1. Open the Joule in your package 
+### 2. Use the doc chat!
+
+Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
+
+Follow the documentation about DocChat 
+## Learn: [Documentation Chat | SAP Help Portal](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/docchat)
+
+### Develop: [Using the Documentation Chat | SAP Help Portal](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/using-documentation-chat)
 ***
 
 ## Feature Enhancement Ideas
