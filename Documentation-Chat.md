@@ -22,19 +22,24 @@ The purpose of this guide is provide you with basic steps on how to initialize i
 
 ## Development Guide
 ### Prerequisites
-### 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e you know the package and your participant number that is assigned for you
-### 2. Ensure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. 
+ 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e you know the package and your participant number that is assigned for you
+ 2. Ensure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. 
 
 The goal is to: 
 
 * get familiar with docs 
 * use it continuously as a helping tool when you need references to documentation 
 
-### 1. Learn how to use the documentation chat 
-
+## 1. Get familiar with DocChat as an additional ABAP AI capability
 For general information about the documentation chat, see [Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/docchat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). 
 
-To start using it, follow the guide in [Using the Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/using-documentation-chat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). and start using the chat 
+## 2. Learn how to use DocChat
+
+To start using DocChat, follow the guide in [Using the Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/using-documentation-chat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). 
+
+## 3. Be creative 
+
+DocChat should be your helping hand, so feel free to test exploratively, give various prompts and be creative! 
 
 ***
 
