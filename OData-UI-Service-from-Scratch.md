@@ -21,7 +21,7 @@ In the RAP world, the requirement to create a RAP BO is the very first step to s
 ## Development Guide
 
 ### Prerequisites
- 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT).  
+ 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT). [Installation Tutorial](https://developers.sap.com/tutorials/abap-install-adt.html)
  2. Make sure that you correctly followed the section _Technical Setup for the Event_, i.e know your participant number so that you can identify your development package in the ABAP System. 
  
 The goal is to: 
