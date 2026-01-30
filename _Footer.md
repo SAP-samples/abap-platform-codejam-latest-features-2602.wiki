@@ -1,5 +1,5 @@
 # Resources
-- This [CodeJam repository](./../../), especially the feature guides in the [Wiki](/../../wiki/)
+- This [CodeJam repository](./../../), especially the feature guides in the [Wiki](./../../wiki/)
 - ABAP Flight Reference Scenario
 	- [Flight Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud)
 	- [Flight Reference Scenario in the System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight?version=active&sap-client=100) in the package `/DMO/FLIGHT`
