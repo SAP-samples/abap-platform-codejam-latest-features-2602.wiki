@@ -1,6 +1,6 @@
 ## Feature Overview
 
-In the RAP world, creating a RAP BO is the very first step to start with. OData UI Service Scratch Generator is the wizard that allows to reach this this from scratch, namely from an empty package. As the name implies, the Generator will build then a end-to-end a full-blown RAP UI service for you. 
+In RAP world, creating a RAP BO is the very first step to start with. OData UI Service Scratch Generator is the wizard that actually allows you to reach this step from scratch, namely from an empty package. As the name implies, the Generator will build then a end-to-end a full-blown RAP UI service for you. 
 
 ## Technical Setup for the Event
 * A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
