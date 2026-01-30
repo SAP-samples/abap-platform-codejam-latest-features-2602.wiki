@@ -1,6 +1,6 @@
 These Wiki pages provide you with walk-through tutorials for 
 ### RAP features: 
-* [Collaborative Draft](./../Collaborative-Draft)
+* [Collaborative Draft](././Collaborative-Draft)
 * [Draft Scope](./../Draft-Scope)
 * [Recommendations](./../Recommendations)
 * [Editable Treeview](./../Editable-Treeview)
