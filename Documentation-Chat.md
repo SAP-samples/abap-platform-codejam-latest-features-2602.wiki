@@ -1,8 +1,8 @@
 ## Feature Overview
 
-DocChat is your friend each time you need some help with public documentation on the SAP Help Portal. This capability in SAP Joule for developers, ABAP AI capabilities allows you to easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
+DocChat is your friend each time you need some help with public documentation on the SAP Help Portal. This capability in SAP Joule for developers - ABAP AI capabilities, allows you to easily and efficiently get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
 
-The purpose of this guide is provide you with basic steps on how to initialize it. 
+The purpose of this guide is provide you with basic steps on how to use documentation chat. 
 
 ## Technical Setup for the Event
 * A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: Follow this [link](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com) to create your ABAP Cloud Project in ADT
