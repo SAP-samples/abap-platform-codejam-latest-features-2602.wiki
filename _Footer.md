@@ -22,4 +22,6 @@ Help us improve the feature by reporting problems you experience during developm
 	- Go to [Issues](../../issues) in this repository. Choose **New Issue**-->**Feature Problem Report**.
 	- Select the feature label and an additional problem category ( `bug`, `enhancement idea`, `question` )
 	- Describe your findings and submit.
+- Provide event feedback  
+You will be asked to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
 - Talk to the experts. 
