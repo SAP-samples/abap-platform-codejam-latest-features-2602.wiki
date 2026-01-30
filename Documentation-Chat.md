@@ -1,11 +1,11 @@
 ## Feature Overview
 
-DocChat is your friend each time you need some help with public documentation on the SAP Help Portal.This capability in SAP Joule for developers, ABAP AI capabilities allows you to easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
+DocChat is your friend each time you need some help with public documentation on the SAP Help Portal. This capability in SAP Joule for developers, ABAP AI capabilities allows you to easily and efficiently and get answers directly from the documentation. This increases significantly your user experience by ensuring to always have the right references.  
 
 The purpose of this guide is provide you with basic steps on how to initialize it. 
 
 ## Technical Setup for the Event
-* A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: [Follow this link to create your ABAP Cloud Project in ADT](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
+* A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: Follow this [link](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com) to create your ABAP Cloud Project in ADT
 * You have been assigned to a participant number
 * There are development packages for your number already present in the system
 * You can work within your respective development packages and you are strongly encouraged to create sub-packages for each feature you choose to try out
@@ -22,15 +22,16 @@ The purpose of this guide is provide you with basic steps on how to initialize i
 
 ## Development Guide
 ### Prerequisites
- 1. Ensure that you correctly followed the section Technical Setup for the Event, i.e you know the package and your participant number that is assigned for you
- 2. Ensure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. 
-
+ 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. If you do not have Joule, please check this: [guide](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/joule-for-developers-abap-ai-capabilities) 
+ 2. Make sure that you correctly followed the section _Technical Setup for the Event_, i.e know your participant number so that you can identify your development package in the ABAP System 
+ 
 The goal is to: 
 
 * get familiar with docs 
 * use it continuously as a helping tool when you need references to documentation 
 
 ## 1. Get familiar with DocChat as an additional ABAP AI capability
+
 For general information about the documentation chat, see [Documentation Chat](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/docchat?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap). 
 
 ## 2. Learn how to use DocChat
