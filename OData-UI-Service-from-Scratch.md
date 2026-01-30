@@ -4,8 +4,8 @@ In the RAP world, the requirement to create a RAP BO is the very first step to s
 
 ## Technical Setup for the Event
 * A dedicated ABAP System ([Link to the Fiori Launchpad](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home)) in an SAP BTP ABAP environment is prepared for this event: Follow this [link](https://adt.only.sap/bridge.html#adt://AI5?sap-adt-project-type=abap-http&sap-adt-project-instance-url=https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap.eu10.hana.ondemand.com)
-* You have been assigned to a participant number
-* There are development packages for your number already present in the system
+* You have been assigned to a participant number  (for example ###=042) 
+* There are development packages for your number already present in the system, for example ZDEVELOPER_###. 
 * You can work within your respective development packages and you are strongly encouraged to create sub-packages for each feature you choose to try out
 
 ## Resources
