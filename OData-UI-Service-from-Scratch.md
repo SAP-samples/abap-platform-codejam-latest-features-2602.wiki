@@ -19,16 +19,27 @@ In RAP world, creating a RAP BO is the very first step to start with. OData UI S
 ***
 
 ## Development Guide
-### Prerequisites
-### 1. Generate a Draft-Enabled OData V4 UI Service
-Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
 
+### Prerequisites
+ 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT).  
+ 2. Make sure that you correctly followed the section _Technical Setup for the Event_, i.e know your participant number so that you can identify your development package in the ABAP System 
+ 
 The goal is to: 
 
-* generate a RAP BO and 
-* expose it as an OData V4 UI Service.
+* get familiar with the OData UI Service from Scratch generator  
+* use it continuously as a helping tool when you need to build a RAP BO 
 
-***
+## 1. Get familiar with OData UI Service from Scratch Wizard
+
+For general information about the wizard  [General Information](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch). 
+
+## 2. Learn how to use OData UI Service from Scratch Wizard
+
+To start using the wizard, follow the guide in [Using the Odata UI Service from Scratch](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard)
+
+## 3. Be creative 
+
+OData UI Service from Scratch Generator should be your helping hand, so feel free to test exploratively, give various prompts and be creative! 
 
 ## Feature Enhancement Ideas
 ## Feedback
