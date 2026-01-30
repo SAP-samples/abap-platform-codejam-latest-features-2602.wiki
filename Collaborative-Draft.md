@@ -65,10 +65,4 @@ If you get stuck or need a reference point, you may always refer to this [simple
 
 ## Feedback
 
-### Feature Feedback
-- Feedback concerning the Features showcased in this CodeJam can be addressed via [GitHub issues](./../../issues) in this repository
-- Feel free to approach the experts and event facilitators present at any time if you see the need for an in-depth discussion
-
-### Event Feedback
-- You will be asked to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
-- Just chat us up directly if you see room for improvement!
+- We appreciate your feedback. See [Tell Us what You Think](./#tell-us-what-you-think).
