@@ -13,7 +13,7 @@ In the RAP world, the requirement to create a RAP BO is the very first step to s
 * [Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud) / in the System: /DMO/FLIGHT
 * [Documentation for the ABAP RESTful Application Programming Model](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
 * [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
-* Latest ADT version: [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
+* Latest ADT version that can [found here](https://tools.hana.ondemand.com/#abap), or with installation tutorial [here](https://developers.sap.com/tutorials/abap-install-adt.html)
 * The RAP Experts present at the event, get in touch!
 
 ***
