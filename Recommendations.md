@@ -12,7 +12,7 @@ This feature introduces **AI-driven enhancements to the RAP framework**, enablin
 
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
 1. Create a RAP BO that is exposed as a OData V4 UI Service with a generator
-2. Enable Collaborative Draft capabilities for the exposed BO
+2. Add Recommendations for the exposed BO
 
 ### Prerequisites
 
@@ -36,13 +36,13 @@ Your prompt could look like this, where `XX` are your initials and `###` your as
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
 >[!Note]
-> If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Recommendation capabilities.
+> If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Recommendations.
 
 ### 2. Add Recommendations to your BO
 
-Follow the guide for [_Adding RAP Recommendations_](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Recommendation capabilities to your BO.
+Follow the guide for [_Adding RAP Recommendations_](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Recommendations to your BO.
 
-Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
+Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
 
 ### Reference Scenario
 
