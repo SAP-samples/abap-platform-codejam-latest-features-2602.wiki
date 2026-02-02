@@ -22,7 +22,7 @@ The purpose of this guide is provide you with basic steps on how to use document
 
 ## Development Guide
 ### Prerequisites
- 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. For installing the latest ADT version please follow: [Installation Tutorial](https://developers.sap.com/tutorials/abap-install-adt.html). If you do not have Joule installed, please check this: [guide](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/joule-for-developers-abap-ai-capabilities) 
+ 1. Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT) with the Joule Installed. For installing the latest ADT version please follow: [Installation Tutorial](https://developers.sap.com/tutorials/abap-install-adt.html). If you do not have Joule installed, please check this [guide](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/joule-for-developers-abap-ai-capabilities) 
  2. Make sure that you correctly followed the section _Technical Setup for the Event_, i.e know your participant number so that you can identify your development package in the ABAP System 
  
 The goal is to: 
