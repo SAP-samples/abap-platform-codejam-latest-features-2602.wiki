@@ -27,7 +27,7 @@ The purpose of this guide is provide you with basic steps on how to use document
  
 The goal is to: 
 
-* get familiar with docs 
+* get familiar with DocChat
 * use it continuously as a helping tool when you need references to documentation 
 
 ## 1. Get familiar with DocChat as an additional ABAP AI capability
