@@ -20,9 +20,9 @@ This feature is available for the following products:
 ---
 ## Development Guide
 
-This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
+This guide explains the steps required to...
 1. Create a read-only RAP BO based on a provided Database Table.
-2. Enable Analytical Table capabilities for the exposed BO.
+2. Enable Analytical Table capabilities for the exposed BO (by providing links to the official documentation on the SAP Help Portal).
 
 ### Prerequisites
 
