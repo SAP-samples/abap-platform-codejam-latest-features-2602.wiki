@@ -57,8 +57,8 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 
 ### 2. Add Analytical Table Capabilities
 
-As soon as you have created all your development objects, follow the steps in the documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables) 
-Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
+As soon as you have created all your development objects, follow the steps in the following documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables).
+
 
 
 
