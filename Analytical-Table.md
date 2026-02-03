@@ -32,13 +32,13 @@ This guide explains the steps required to...
 
 ### 1. Create a Read-only Business Object Based on an Existing Database Table
 
-1. In your development package in the ABAP System, find the already existing database table that was provided for you.
+1. In your development package in the ABAP system, find the already existing database table that was provided for you.
 2. Based on this database table, create the following development objects:
-2.1 An interface view
-2.2 A consumption view/projection view
-2.3 Metadata extension
-2.4 Service definition (OData V4 UI Service)
-2.5 Service binding (OData V4 UI Service)
+   1. An interface view
+   2. A consumption view / projection view
+   3. A metadata extension
+   4. A service definition (OData V4 UI Service)
+   5. A service binding (OData V4 UI Service)
 
 ### 2. Add Analytical Table Capabilities
 
