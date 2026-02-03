@@ -39,7 +39,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 2.3 Metadata extension
 2.4 Service definition
 2.5 Service binding
-3. As soon as you have created all your development objects, follow the steps in the documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables) 
+
 
 The goal is to...
 - generate a draft-enabled RAP BO,
@@ -55,14 +55,12 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 >[!Note]
 > If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Collaborative Draft capabilities.
 
-### 2. Add Collaborative Draft Capabilities to your BO
+### 2. Add Analytical Table Capabilities
 
-Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
-
+As soon as you have created all your development objects, follow the steps in the documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables) 
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
 
-> [!Tip]
-> What about inviting other participants or the experts present in the session to collaborate with you on a draft?
+
 
 ### Reference Scenario
 
