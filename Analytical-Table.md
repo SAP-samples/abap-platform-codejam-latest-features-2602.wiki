@@ -40,24 +40,12 @@ This guide provides links to official documentation on the SAP Help Portal, that
 2.4 Service definition
 2.5 Service binding
 
-
-The goal is to...
-- generate a draft-enabled RAP BO,
-- and expose it as an OData V4 UI Service.
-
-The entities and data fields you want to use for your application are entirely up to you, but to experience the Collaborative Draft feature, it would make sense to have some editable data fields.
-
-Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
-> Create a transactional application for a travel agency. Create a root entity for travels and a child entity for bookings. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
-
-After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
-
->[!Note]
-> If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Collaborative Draft capabilities.
-
 ### 2. Add Analytical Table Capabilities
 
 As soon as you have created all your development objects, follow the steps in the following documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables).
+
+>[!Note]
+> You can ignore the prerequisites in the documentation and immediately start with the implementation steps for the interface view.
 
 
 
