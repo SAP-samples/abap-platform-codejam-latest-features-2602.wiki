@@ -6,7 +6,7 @@ The purpose of the guide is provide you with basic information on how to include
 
 You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
 
-### Further reading
+### Further Reading
 
 - [Concept documentation for Collaborative Draft Handling](https://help.sap.com/docs/abap-cloud/abap-rap/collaborative-draft?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal in the _Learn_ section
 - Blog Post on "[How to collaborate on an entity of a draft enabled RAP Business Object?"](https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-collaborate-on-an-entity-of-a-draft-enabled-rap-business-object/ba-p/14216444), which also provides a step-by-step guide on how to enable an existing draft-enabled RAP BO for collaborative draft
