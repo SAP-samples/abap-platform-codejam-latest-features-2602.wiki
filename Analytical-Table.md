@@ -30,9 +30,11 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
-### 1. Generate a Draft-Enabled OData V4 UI Service
+### 1. Create an Interface View Based on a Database Table
 
-Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+-In your development package in the ABAP System, find the already existing database table that was provided for you.
+-Based on this database table, create an Interface View.
+-As soon as you have created your Interface View, follow the steps in the documentation in order to implement the RAP Analytical Table: https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables 
 
 The goal is to...
 - generate a draft-enabled RAP BO,
