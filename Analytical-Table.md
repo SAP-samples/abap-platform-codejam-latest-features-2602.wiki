@@ -30,7 +30,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
-### 1. Create an Interface View Based on a Database Table
+### 1. Create a Read-only Business Object Based on an Existing Database Table
 
 1. In your development package in the ABAP System, find the already existing database table that was provided for you.
 2. Based on this database table, create the following development objects:
