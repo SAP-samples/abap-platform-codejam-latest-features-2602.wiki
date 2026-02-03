@@ -37,16 +37,12 @@ This guide provides links to official documentation on the SAP Help Portal, that
 2.1 An interface view
 2.2 A consumption view/projection view
 2.3 Metadata extension
-2.4 Service definition
-2.5 Service binding
+2.4 Service definition (OData V4 UI Service)
+2.5 Service binding (OData V4 UI Service)
 
 ### 2. Add Analytical Table Capabilities
 
 As soon as you have created all your development objects, follow the steps in the following documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables).
-
->[!Note]
-> You can ignore the prerequisites in the documentation and immediately start with the implementation steps for the interface view.
-
 
 
 
