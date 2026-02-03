@@ -32,9 +32,9 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### 1. Create an Interface View Based on a Database Table
 
--In your development package in the ABAP System, find the already existing database table that was provided for you.
--Based on this database table, create an Interface View.
--As soon as you have created your Interface View, follow the steps in the documentation in order to implement the RAP Analytical Table: https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables 
+1. In your development package in the ABAP System, find the already existing database table that was provided for you.
+2. Based on this database table, create an Interface View.
+3. As soon as you have created your Interface View, follow the steps in the documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables) 
 
 The goal is to...
 - generate a draft-enabled RAP BO,
