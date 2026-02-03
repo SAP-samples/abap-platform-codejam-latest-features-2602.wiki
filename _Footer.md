@@ -17,10 +17,10 @@ We appreciate your feedback. Use any of the options below:
 Let us know what you think about a feature you implemented:
 	- Go to [Issues](../issues) in this repository. Choose **New Issue**-->**Feature Feedback**.
 	- Select the feature label, complete the form with ratings and comments, and submit.
-- Report a problem (bug, enhancement idea, question)  
+- Report a problem (bug, documentation issue, enhancement idea, question)  
 Help us improve the feature by reporting problems you experience during development: 
 	- Go to [Issues](../issues) in this repository. Choose **New Issue**-->**Feature Problem Report**.
-	- Select the feature label and an additional problem category ( `bug`, `enhancement idea`, `question` )
+	- Select the feature label and an additional problem category ( `bug`, `documentation` `enhancement idea`, `question` )
 	- Describe your findings and submit.
 - Provide event feedback  
 You will be asked to participate in a small survey when the event is concluded to give feedback regarding the CodeJam itself
