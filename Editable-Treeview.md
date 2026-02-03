@@ -23,7 +23,7 @@ This guide assists you in developing a hierarchy-based CDS model on an OData UI 
 This feature is available for the following products: 
 - SAP BTP, ABAP environment as of **2502**
 - SAP S/4HANA Cloud as of **2502**
-- SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**.
+- SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**
 
 
 
