@@ -70,9 +70,7 @@ If you get stuck or need a reference point, you may always refer to this [simple
 
 ## Feature Enhancement Ideas
 
-- Combine Collaborative Draft with other features showcased in this CodeJam, for example, add Recommendations to your BO
-- Add Event-driven Side Effects to your BO, another feature that makes use of a WebSocket-connection
-- ...
+- 
 
 ## Feedback
 
