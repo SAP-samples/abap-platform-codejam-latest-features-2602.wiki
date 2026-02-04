@@ -59,7 +59,38 @@ define root view entity TEST_I_TRAVEL_ANA_MI
       overall_status as OverallStatus
 }
 ```
-   2.2. A consumption view / projection view  
+   2.2. A consumption view / projection view 
+```
+@Metadata.allowExtensions: true
+@AccessControl.authorizationCheck:#NOT_REQUIRED
+@EndUserText.label: 'Projection View Travel Analytical Table'
+define root view entity TEST_C_TRAVEL_ANA_MI
+  provider contract transactional_query
+  as projection on TEST_I_TRAVEL_ANA_MI
+{
+  key TravelUuid,
+      TravelId,
+      AgencyId,
+      CustomerId,
+      BeginDate,
+      EndDate,
+      @Semantics.amount.currencyCode: 'CurrencyCode'
+      BookingFee,
+      @Semantics.amount.currencyCode: 'CurrencyCode'
+      TotalPrice,
+      @Consumption: {
+          valueHelpDefinition: [ {
+          entity.element: 'Currency',
+          entity.name: 'I_CurrencyStdVH',
+          useForValidation: true
+          } ]
+          }
+      CurrencyCode,
+      Description,
+      OverallStatus
+}
+
+``` 
    2.3. A metadata extension  
    2.4. A service definition (OData V4 UI Service)  
    2.5. A service binding (OData V4 UI Service)
