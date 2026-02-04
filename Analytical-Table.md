@@ -35,7 +35,7 @@ This guide explains the steps required to...
 1. In your development package in the ABAP system, find the already existing database table that was provided for you.
 2. Based on this database table, create the following development objects for a read-only business object:
 
- 2.1. An interface view
+2.1. An interface view
 <details>
 <summary>Click to expand code</summary>
 
