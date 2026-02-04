@@ -147,28 +147,28 @@ This guide explains the steps required to...
         } ]
         TravelId;
 
-        @EndUserText.label: 'Total Price (#SUM)'
+        @EndUserText.label: 'Total Price'
         @UI.identification: [ {
           position: 30 ,
-          label: 'Total Price (#SUM)'
+          label: 'Total Price'
         } ]
         @UI.lineItem: [ {
           position: 30 ,
-          label: 'Total Price (#SUM)'
+          label: 'Total Price'
         } ]
         @UI.selectionField: [ {
           position: 30
         } ]
         TotalPrice;
 
-        @EndUserText.label: 'Booking Fee (#AVG)'
+        @EndUserText.label: 'Booking Fee'
         @UI.identification: [ {
           position: 40 ,
-          label: 'Booking Fee (#AVG)'
+          label: 'Booking Fee'
         } ]
         @UI.lineItem: [ {
           position: 40 ,
-          label: 'Booking Fee (#AVG)'
+          label: 'Booking Fee'
         } ]
         @UI.selectionField: [ {
           position: 40
