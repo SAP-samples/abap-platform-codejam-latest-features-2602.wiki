@@ -60,6 +60,8 @@ define root view entity TEST_I_TRAVEL_ANA_MI
 }
 ```
    2.2. A consumption view / projection view 
+<details>
+<summary>Click to expand code</summary>
 ```
 @Metadata.allowExtensions: true
 @AccessControl.authorizationCheck:#NOT_REQUIRED
@@ -91,7 +93,143 @@ define root view entity TEST_C_TRAVEL_ANA_MI
 }
 
 ``` 
-   2.3. A metadata extension  
+   2.3. A metadata extension 
+```
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'TravelId'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'TravelId'
+annotate entity TEST_C_TRAVEL_ANA_MI with
+{
+  @UI.hidden: true
+  @EndUserText.label: 'Travel UUID'
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  TravelUuid;
+
+  @EndUserText.label: 'TravelID'
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 20 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'TravelID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'TravelID'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  TravelId;
+
+  @EndUserText.label: 'Total Price (#SUM)'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Total Price (#SUM)'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Total Price (#SUM)'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  TotalPrice;
+
+  @EndUserText.label: 'Booking Fee (#AVG)'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Booking Fee (#AVG)'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Booking Fee (#AVG)'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  BookingFee;
+
+  @EndUserText.label: 'BeginDate'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'BeginDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'BeginDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  BeginDate;
+
+  @EndUserText.label: 'EndDate'
+  @UI.identification: [ {
+    position: 60 ,
+    label: 'EndDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 ,
+    label: 'EndDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  EndDate;
+
+  @EndUserText.label: 'OverallStatus'
+  @UI.identification: [ {
+    position: 70 ,
+    label: 'OverallStatus'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 ,
+    label: 'OverallStatus'
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  OverallStatus;
+
+  @EndUserText.label: 'Description'
+  @UI.identification: [ {
+    position: 80 ,
+    label: 'Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 ,
+    label: 'Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Description;
+
+  @EndUserText.label: 'CurrencyCode'
+  @UI.selectionField: [ {
+   position: 90
+  } ]
+  CurrencyCode;
+
+}
+``` 
    2.4. A service definition (OData V4 UI Service)  
    2.5. A service binding (OData V4 UI Service)
 
