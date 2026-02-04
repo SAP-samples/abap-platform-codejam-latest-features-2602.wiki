@@ -38,7 +38,7 @@ This guide explains the steps required to...
       <details>
       <summary>Click to expand code</summary>
 
-      ```abap
+      ```
       @AbapCatalog.viewEnhancementCategory: [#NONE]
       @AccessControl.authorizationCheck: #NOT_REQUIRED
       @EndUserText.label: 'Interface View Travel Analytical Table'
@@ -67,7 +67,7 @@ This guide explains the steps required to...
       <details>
       <summary>Click to expand code</summary>
 
-      ```abap
+      ```
       @Metadata.allowExtensions: true
       @AccessControl.authorizationCheck:#NOT_REQUIRED
       @EndUserText.label: 'Projection View Travel Analytical Table'
@@ -103,7 +103,7 @@ This guide explains the steps required to...
       <details>
       <summary>Click to expand code</summary>
 
-      ```abap
+      ```
       @Metadata.layer: #CORE
       @UI.headerInfo.title.type: #STANDARD
       @UI.headerInfo.title.value: 'TravelId'
