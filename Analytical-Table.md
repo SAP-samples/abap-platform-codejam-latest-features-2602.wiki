@@ -37,7 +37,7 @@ This guide explains the steps required to...
 
    2.1. An interface view
 
-      Based on your database table, create an interface view and add the following code.
+      Based on your database table, create an interface view and add the following code:
       <details>
       <summary>Click to expand code</summary>
 
@@ -67,6 +67,8 @@ This guide explains the steps required to...
       </details>
 
    2.2. A consumption view / projection view
+
+      Based on your interface, create a projection view and add the following code:
       <details>
       <summary>Click to expand code</summary>
 
@@ -103,6 +105,8 @@ This guide explains the steps required to...
       </details>
 
    2.3. A metadata extension
+
+      Based on your projection view, create a metadata extension and add the following code:
       <details>
       <summary>Click to expand code</summary>
 
