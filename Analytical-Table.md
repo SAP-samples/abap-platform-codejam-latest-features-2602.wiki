@@ -251,9 +251,9 @@ This guide explains the steps required to...
 
    Based on your projection view, create a service definition with an OData V4 UI Service.
 
-   2.5. A service binding (OData V4 UI Service)
+   2.5. A service binding
    
-   Based on your service definition create a service binding.
+   Based on your service definition create a service binding with an OData V4 UI Service.
 
 ### 2. Add Analytical Table Capabilities
 
