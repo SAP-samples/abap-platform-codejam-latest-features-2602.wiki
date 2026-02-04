@@ -41,21 +41,27 @@ This guide explains the steps required to...
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'Interface View Travel Analytical Table'
 @Metadata.ignorePropagatedAnnotations: true
-define root view entity TEST_I_TRAVEL_ANA_MI as select from testdb_trvl_ana
+define root view entity TEST_I_TRAVEL_ANA_MI
+  as select from testdb_trvl_ana
 {
-  key travel_uuid as TravelUuid,
-  travel_id as TravelId,
-  agency_id as AgencyId,
-  customer_id as CustomerId,
-  begin_date as BeginDate,
-  end_date as EndDate,
-  @Semantics.amount.currencyCode: 'CurrencyCode'
-  booking_fee as BookingFee,
-  @Semantics.amount.currencyCode: 'CurrencyCode'
-  total_price as TotalPrice,
-  currency_code as CurrencyCode,
-  description as Description,
-  overall_status as OverallStatus
+  key travel_uuid    as TravelUuid,
+      travel_id      as TravelId,
+      agency_id      as AgencyId,
+      customer_id    as CustomerId,
+      begin_date     as BeginDate,
+      end_date       as EndDate,
+      @Semantics.amount.currencyCode: 'CurrencyCode'
+      booking_fee    as BookingFee,
+      @Semantics.amount.currencyCode: 'CurrencyCode'
+      total_price    as TotalPrice,
+      currency_code  as CurrencyCode,
+      description    as Description,
+      overall_status as OverallStatus
+      //  local_created_by as LocalCreatedBy,
+      //  local_created_at as LocalCreatedAt,
+      //  local_last_changed_by as LocalLastChangedBy,
+      //  local_last_changed_at as LocalLastChangedAt,
+      //  last_changed_at as LastChangedAt
 }
 ```
    2.2. A consumption view / projection view  
