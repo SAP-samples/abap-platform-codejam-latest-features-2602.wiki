@@ -247,9 +247,14 @@ This guide explains the steps required to...
       ```
       </details>
 
-   2.4. A service definition (OData V4 UI Service)
+   2.4. A service definition
+
+   Based on your projection view, create a service definition with an OData V4 UI Service.
 
    2.5. A service binding (OData V4 UI Service)
+   
+   Based on your service definition create a service binding.
+
 ### 2. Add Analytical Table Capabilities
 
 As soon as you have created all your development objects, follow the steps in the following documentation in order to implement the RAP Analytical Table: [Developing Read-Only RAP Analytical Tables](https://help.sap.com/docs/abap-cloud/abap-rap/developing-read-only-rap-analytical-tables).
