@@ -36,6 +36,7 @@ This guide explains the steps required to...
 2. Based on this database table, create the following development objects for a read-only business object:
 
    2.1. An interface view
+
       Based on your database table, create an interface view and add the following code.
       <details>
       <summary>Click to expand code</summary>
