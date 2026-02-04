@@ -68,7 +68,7 @@ This guide explains the steps required to...
 
    2.2. A consumption view / projection view
 
-      Based on your interface, create a projection view and add the following code:
+      Based on your interface view, create a projection view and add the following code:
       <details>
       <summary>Click to expand code</summary>
 
