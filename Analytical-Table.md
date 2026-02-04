@@ -38,6 +38,7 @@ This guide explains the steps required to...
    2.1. An interface view
 <details>
 <summary>Click to expand code</summary>
+
 ```
 @AbapCatalog.viewEnhancementCategory: [#NONE]
 @AccessControl.authorizationCheck: #NOT_REQUIRED
@@ -62,9 +63,12 @@ define root view entity TEST_I_TRAVEL_ANA_MI
 }
 ```
 </details>
-   2.2. A consumption view / projection view 
+
+   2.2. A consumption view / projection view
+ 
 <details>
 <summary>Click to expand code</summary>
+
 ```
 @Metadata.allowExtensions: true
 @AccessControl.authorizationCheck:#NOT_REQUIRED
@@ -94,12 +98,14 @@ define root view entity TEST_C_TRAVEL_ANA_MI
       Description,
       OverallStatus
 }
-
 ``` 
 </details>
+
    2.3. A metadata extension 
+
 <details>
 <summary>Click to expand code</summary>
+
 ```
 @Metadata.layer: #CORE
 @UI.headerInfo.title.type: #STANDARD
@@ -235,8 +241,8 @@ annotate entity TEST_C_TRAVEL_ANA_MI with
   CurrencyCode;
 
 }
-</details>
 ``` 
+</details>
    2.4. A service definition (OData V4 UI Service)  
    2.5. A service binding (OData V4 UI Service)
 
