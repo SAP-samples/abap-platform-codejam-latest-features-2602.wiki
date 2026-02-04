@@ -36,7 +36,8 @@ This guide explains the steps required to...
 2. Based on this database table, create the following development objects for a read-only business object:
 
    2.1. An interface view
-  `@AbapCatalog.viewEnhancementCategory: [#NONE]
+```
+@AbapCatalog.viewEnhancementCategory: [#NONE]
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'Interface View Travel Analytical Table'
 @Metadata.ignorePropagatedAnnotations: true
@@ -55,7 +56,8 @@ define root view entity TEST_I_TRAVEL_ANA_MI as select from testdb_trvl_ana
   currency_code as CurrencyCode,
   description as Description,
   overall_status as OverallStatus
-}`
+}
+```
    2.2. A consumption view / projection view  
    2.3. A metadata extension  
    2.4. A service definition (OData V4 UI Service)  
