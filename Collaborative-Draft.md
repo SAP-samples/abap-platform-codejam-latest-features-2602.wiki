@@ -57,7 +57,7 @@ Follow the guide for [_Developing Transactional Apps with Collaborative Draft Ca
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
 
 > [!Tip]
-> What about inviting other participants or the experts present in the session to collaborate with you on a draft?
+> What about inviting other participants, or the experts present in the session, to collaborate with you on a draft?
 
 ### Reference Scenario
 
