@@ -35,7 +35,7 @@ This guide explains the steps required to...
 1. In your development package in the ABAP system, find the already existing database table that was provided for you.
 2. Based on this database table, create the following development objects for a read-only business object:
 
-   2.1. An interface view
+2.1. An interface view
 <details>
 <summary>Click to expand code</summary>
 
@@ -64,7 +64,7 @@ define root view entity TEST_I_TRAVEL_ANA_MI
 ```
 </details>
 
-    2.2. A consumption view / projection view
+2.2. A consumption view / projection view
  
 <details>
 <summary>Click to expand code</summary>
@@ -101,7 +101,7 @@ define root view entity TEST_C_TRAVEL_ANA_MI
 ``` 
 </details>
 
-    2.3. A metadata extension 
+2.3. A metadata extension 
 
 <details>
 <summary>Click to expand code</summary>
@@ -243,8 +243,8 @@ annotate entity TEST_C_TRAVEL_ANA_MI with
 }
 ``` 
 </details>
-    2.4. A service definition (OData V4 UI Service)  
-    2.5. A service binding (OData V4 UI Service)
+2.4. A service definition (OData V4 UI Service)  
+2.5. A service binding (OData V4 UI Service)
 
 ### 2. Add Analytical Table Capabilities
 
