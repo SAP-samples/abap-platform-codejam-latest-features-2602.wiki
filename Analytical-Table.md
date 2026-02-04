@@ -57,11 +57,6 @@ define root view entity TEST_I_TRAVEL_ANA_MI
       currency_code  as CurrencyCode,
       description    as Description,
       overall_status as OverallStatus
-      //  local_created_by as LocalCreatedBy,
-      //  local_created_at as LocalCreatedAt,
-      //  local_last_changed_by as LocalLastChangedBy,
-      //  local_last_changed_at as LocalLastChangedAt,
-      //  last_changed_at as LastChangedAt
 }
 ```
    2.2. A consumption view / projection view  
