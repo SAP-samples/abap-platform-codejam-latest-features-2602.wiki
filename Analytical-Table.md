@@ -229,6 +229,7 @@ annotate entity TEST_C_TRAVEL_ANA_MI with
   CurrencyCode;
 
 }
+</details>
 ``` 
    2.4. A service definition (OData V4 UI Service)  
    2.5. A service binding (OData V4 UI Service)
