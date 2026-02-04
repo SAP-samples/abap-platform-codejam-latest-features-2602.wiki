@@ -36,6 +36,8 @@ This guide explains the steps required to...
 2. Based on this database table, create the following development objects for a read-only business object:
 
    2.1. An interface view
+<details>
+<summary>Click to expand code</summary>
 ```
 @AbapCatalog.viewEnhancementCategory: [#NONE]
 @AccessControl.authorizationCheck: #NOT_REQUIRED
@@ -59,7 +61,10 @@ define root view entity TEST_I_TRAVEL_ANA_MI
       overall_status as OverallStatus
 }
 ```
+</details>
    2.2. A consumption view / projection view 
+<details>
+<summary>Click to expand code</summary>
 ```
 @Metadata.allowExtensions: true
 @AccessControl.authorizationCheck:#NOT_REQUIRED
@@ -91,6 +96,7 @@ define root view entity TEST_C_TRAVEL_ANA_MI
 }
 
 ``` 
+</details>
    2.3. A metadata extension 
 <details>
 <summary>Click to expand code</summary>
