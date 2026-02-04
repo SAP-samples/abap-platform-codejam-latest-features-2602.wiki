@@ -60,8 +60,6 @@ define root view entity TEST_I_TRAVEL_ANA_MI
 }
 ```
    2.2. A consumption view / projection view 
-<details>
-<summary>Click to expand code</summary>
 ```
 @Metadata.allowExtensions: true
 @AccessControl.authorizationCheck:#NOT_REQUIRED
@@ -94,6 +92,8 @@ define root view entity TEST_C_TRAVEL_ANA_MI
 
 ``` 
    2.3. A metadata extension 
+<details>
+<summary>Click to expand code</summary>
 ```
 @Metadata.layer: #CORE
 @UI.headerInfo.title.type: #STANDARD
