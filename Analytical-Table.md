@@ -34,217 +34,214 @@ This guide explains the steps required to...
 
 1. In your development package in the ABAP system, find the already existing database table that was provided for you.
 2. Based on this database table, create the following development objects for a read-only business object:
+   2.1. An interface view
+      <details>
+      <summary>Click to expand code</summary>
 
-2.1. An interface view
-<details>
-<summary>Click to expand code</summary>
+      ```abap
+      @AbapCatalog.viewEnhancementCategory: [#NONE]
+      @AccessControl.authorizationCheck: #NOT_REQUIRED
+      @EndUserText.label: 'Interface View Travel Analytical Table'
+      @Metadata.ignorePropagatedAnnotations: true
+      define root view entity TEST_I_TRAVEL_ANA_MI
+        as select from testdb_trvl_ana
+      {
+        key travel_uuid    as TravelUuid,
+             travel_id      as TravelId,
+             agency_id      as AgencyId,
+             customer_id    as CustomerId,
+             begin_date     as BeginDate,
+             end_date       as EndDate,
+             @Semantics.amount.currencyCode: 'CurrencyCode'
+             booking_fee    as BookingFee,
+             @Semantics.amount.currencyCode: 'CurrencyCode'
+             total_price    as TotalPrice,
+             currency_code  as CurrencyCode,
+             description    as Description,
+             overall_status as OverallStatus
+      }
+      ```
+      </details>
 
-```
-@AbapCatalog.viewEnhancementCategory: [#NONE]
-@AccessControl.authorizationCheck: #NOT_REQUIRED
-@EndUserText.label: 'Interface View Travel Analytical Table'
-@Metadata.ignorePropagatedAnnotations: true
-define root view entity TEST_I_TRAVEL_ANA_MI
-  as select from testdb_trvl_ana
-{
-  key travel_uuid    as TravelUuid,
-      travel_id      as TravelId,
-      agency_id      as AgencyId,
-      customer_id    as CustomerId,
-      begin_date     as BeginDate,
-      end_date       as EndDate,
-      @Semantics.amount.currencyCode: 'CurrencyCode'
-      booking_fee    as BookingFee,
-      @Semantics.amount.currencyCode: 'CurrencyCode'
-      total_price    as TotalPrice,
-      currency_code  as CurrencyCode,
-      description    as Description,
-      overall_status as OverallStatus
-}
-```
-</details>
+   2.2. A consumption view / projection view
+      <details>
+      <summary>Click to expand code</summary>
 
-2.2. A consumption view / projection view
- 
-<details>
-<summary>Click to expand code</summary>
+      ```abap
+      @Metadata.allowExtensions: true
+      @AccessControl.authorizationCheck:#NOT_REQUIRED
+      @EndUserText.label: 'Projection View Travel Analytical Table'
+      define root view entity TEST_C_TRAVEL_ANA_MI
+        provider contract transactional_query
+        as projection on TEST_I_TRAVEL_ANA_MI
+      {
+        key TravelUuid,
+             TravelId,
+             AgencyId,
+             CustomerId,
+             BeginDate,
+             EndDate,
+             @Semantics.amount.currencyCode: 'CurrencyCode'
+             BookingFee,
+             @Semantics.amount.currencyCode: 'CurrencyCode'
+             TotalPrice,
+             @Consumption: {
+                 valueHelpDefinition: [ {
+                 entity.element: 'Currency',
+                 entity.name: 'I_CurrencyStdVH',
+                 useForValidation: true
+                 } ]
+                 }
+             CurrencyCode,
+             Description,
+             OverallStatus
+      }
+      ```
+      </details>
 
-```
-@Metadata.allowExtensions: true
-@AccessControl.authorizationCheck:#NOT_REQUIRED
-@EndUserText.label: 'Projection View Travel Analytical Table'
-define root view entity TEST_C_TRAVEL_ANA_MI
-  provider contract transactional_query
-  as projection on TEST_I_TRAVEL_ANA_MI
-{
-  key TravelUuid,
-      TravelId,
-      AgencyId,
-      CustomerId,
-      BeginDate,
-      EndDate,
-      @Semantics.amount.currencyCode: 'CurrencyCode'
-      BookingFee,
-      @Semantics.amount.currencyCode: 'CurrencyCode'
-      TotalPrice,
-      @Consumption: {
-          valueHelpDefinition: [ {
-          entity.element: 'Currency',
-          entity.name: 'I_CurrencyStdVH',
-          useForValidation: true
-          } ]
-          }
-      CurrencyCode,
-      Description,
-      OverallStatus
-}
-``` 
-</details>
+   2.3. A metadata extension
+      <details>
+      <summary>Click to expand code</summary>
 
-2.3. A metadata extension 
+      ```abap
+      @Metadata.layer: #CORE
+      @UI.headerInfo.title.type: #STANDARD
+      @UI.headerInfo.title.value: 'TravelId'
+      @UI.headerInfo.description.type: #STANDARD
+      @UI.headerInfo.description.value: 'TravelId'
+      annotate entity TEST_C_TRAVEL_ANA_MI with
+      {
+        @UI.hidden: true
+        @EndUserText.label: 'Travel UUID'
+        @UI.identification: [ {
+          position: 10 ,
+          label: 'UUID'
+        } ]
+        @UI.lineItem: [ {
+          position: 10 ,
+          label: 'UUID'
+        } ]
+        @UI.selectionField: [ {
+          position: 10
+        } ]
+        TravelUuid;
 
-<details>
-<summary>Click to expand code</summary>
+        @EndUserText.label: 'TravelID'
+        @UI.facet: [ {
+          label: 'General Information',
+          id: 'GeneralInfo',
+          purpose: #STANDARD,
+          position: 20 ,
+          type: #IDENTIFICATION_REFERENCE
+        } ]
+        @UI.identification: [ {
+          position: 20 ,
+          label: 'TravelID'
+        } ]
+        @UI.lineItem: [ {
+          position: 20 ,
+          label: 'TravelID'
+        } ]
+        @UI.selectionField: [ {
+          position: 20
+        } ]
+        TravelId;
 
-```
-@Metadata.layer: #CORE
-@UI.headerInfo.title.type: #STANDARD
-@UI.headerInfo.title.value: 'TravelId'
-@UI.headerInfo.description.type: #STANDARD
-@UI.headerInfo.description.value: 'TravelId'
-annotate entity TEST_C_TRAVEL_ANA_MI with
-{
-  @UI.hidden: true
-  @EndUserText.label: 'Travel UUID'
-  @UI.identification: [ {
-    position: 10 ,
-    label: 'UUID'
-  } ]
-  @UI.lineItem: [ {
-    position: 10 ,
-    label: 'UUID'
-  } ]
-  @UI.selectionField: [ {
-    position: 10
-  } ]
-  TravelUuid;
+        @EndUserText.label: 'Total Price (#SUM)'
+        @UI.identification: [ {
+          position: 30 ,
+          label: 'Total Price (#SUM)'
+        } ]
+        @UI.lineItem: [ {
+          position: 30 ,
+          label: 'Total Price (#SUM)'
+        } ]
+        @UI.selectionField: [ {
+          position: 30
+        } ]
+        TotalPrice;
 
-  @EndUserText.label: 'TravelID'
-  @UI.facet: [ {
-    label: 'General Information',
-    id: 'GeneralInfo',
-    purpose: #STANDARD,
-    position: 20 ,
-    type: #IDENTIFICATION_REFERENCE
-  } ]
-  @UI.identification: [ {
-    position: 20 ,
-    label: 'TravelID'
-  } ]
-  @UI.lineItem: [ {
-    position: 20 ,
-    label: 'TravelID'
-  } ]
-  @UI.selectionField: [ {
-    position: 20
-  } ]
-  TravelId;
+        @EndUserText.label: 'Booking Fee (#AVG)'
+        @UI.identification: [ {
+          position: 40 ,
+          label: 'Booking Fee (#AVG)'
+        } ]
+        @UI.lineItem: [ {
+          position: 40 ,
+          label: 'Booking Fee (#AVG)'
+        } ]
+        @UI.selectionField: [ {
+          position: 40
+        } ]
+        BookingFee;
 
-  @EndUserText.label: 'Total Price (#SUM)'
-  @UI.identification: [ {
-    position: 30 ,
-    label: 'Total Price (#SUM)'
-  } ]
-  @UI.lineItem: [ {
-    position: 30 ,
-    label: 'Total Price (#SUM)'
-  } ]
-  @UI.selectionField: [ {
-    position: 30
-  } ]
-  TotalPrice;
+        @EndUserText.label: 'BeginDate'
+        @UI.identification: [ {
+          position: 50 ,
+          label: 'BeginDate'
+        } ]
+        @UI.lineItem: [ {
+          position: 50 ,
+          label: 'BeginDate'
+        } ]
+        @UI.selectionField: [ {
+          position: 50
+        } ]
+        BeginDate;
 
-  @EndUserText.label: 'Booking Fee (#AVG)'
-  @UI.identification: [ {
-    position: 40 ,
-    label: 'Booking Fee (#AVG)'
-  } ]
-  @UI.lineItem: [ {
-    position: 40 ,
-    label: 'Booking Fee (#AVG)'
-  } ]
-  @UI.selectionField: [ {
-    position: 40
-  } ]
-  BookingFee;
+        @EndUserText.label: 'EndDate'
+        @UI.identification: [ {
+          position: 60 ,
+          label: 'EndDate'
+        } ]
+        @UI.lineItem: [ {
+          position: 60 ,
+          label: 'EndDate'
+        } ]
+        @UI.selectionField: [ {
+          position: 60
+        } ]
+        EndDate;
 
-  @EndUserText.label: 'BeginDate'
-  @UI.identification: [ {
-    position: 50 ,
-    label: 'BeginDate'
-  } ]
-  @UI.lineItem: [ {
-    position: 50 ,
-    label: 'BeginDate'
-  } ]
-  @UI.selectionField: [ {
-    position: 50
-  } ]
-  BeginDate;
+        @EndUserText.label: 'OverallStatus'
+        @UI.identification: [ {
+          position: 70 ,
+          label: 'OverallStatus'
+        } ]
+        @UI.lineItem: [ {
+          position: 70 ,
+          label: 'OverallStatus'
+        } ]
+        @UI.selectionField: [ {
+          position: 70
+        } ]
+        OverallStatus;
 
-  @EndUserText.label: 'EndDate'
-  @UI.identification: [ {
-    position: 60 ,
-    label: 'EndDate'
-  } ]
-  @UI.lineItem: [ {
-    position: 60 ,
-    label: 'EndDate'
-  } ]
-  @UI.selectionField: [ {
-    position: 60
-  } ]
-  EndDate;
+        @EndUserText.label: 'Description'
+        @UI.identification: [ {
+          position: 80 ,
+          label: 'Description'
+        } ]
+        @UI.lineItem: [ {
+          position: 80 ,
+          label: 'Description'
+        } ]
+        @UI.selectionField: [ {
+          position: 80
+        } ]
+        Description;
 
-  @EndUserText.label: 'OverallStatus'
-  @UI.identification: [ {
-    position: 70 ,
-    label: 'OverallStatus'
-  } ]
-  @UI.lineItem: [ {
-    position: 70 ,
-    label: 'OverallStatus'
-  } ]
-  @UI.selectionField: [ {
-    position: 70
-  } ]
-  OverallStatus;
+        @EndUserText.label: 'CurrencyCode'
+        @UI.selectionField: [ {
+         position: 90
+        } ]
+        CurrencyCode;
+      }
+      ```
+      </details>
 
-  @EndUserText.label: 'Description'
-  @UI.identification: [ {
-    position: 80 ,
-    label: 'Description'
-  } ]
-  @UI.lineItem: [ {
-    position: 80 ,
-    label: 'Description'
-  } ]
-  @UI.selectionField: [ {
-    position: 80
-  } ]
-  Description;
-
-  @EndUserText.label: 'CurrencyCode'
-  @UI.selectionField: [ {
-   position: 90
-  } ]
-  CurrencyCode;
-
-}
-``` 
-</details>
-2.4 A service definition (OData V4 UI Service)  
-2.5 A service binding (OData V4 UI Service)  
+   2.4. A service definition (OData V4 UI Service)
+   2.5. A service binding (OData V4 UI Service)
 
 
 ### 2. Add Analytical Table Capabilities
