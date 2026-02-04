@@ -37,7 +37,7 @@ This guide explains the steps required to...
 
    2.1. An interface view
 
-      Based on your database table, create an interface view and add the following code:
+      Based on your database table, create an interface view and adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
@@ -46,8 +46,8 @@ This guide explains the steps required to...
       @AccessControl.authorizationCheck: #NOT_REQUIRED
       @EndUserText.label: 'Interface View Travel Analytical Table'
       @Metadata.ignorePropagatedAnnotations: true
-      define root view entity TEST_I_TRAVEL_ANA_MI
-        as select from testdb_trvl_ana
+      define root view entity <your entity>
+        as select from <database>
       {
         key travel_uuid    as TravelUuid,
              travel_id      as TravelId,
@@ -68,7 +68,7 @@ This guide explains the steps required to...
 
    2.2. A consumption view / projection view
 
-      Based on your interface view, create a projection view and add the following code:
+      Based on your interface view, create a projection view and and adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
@@ -76,9 +76,9 @@ This guide explains the steps required to...
       @Metadata.allowExtensions: true
       @AccessControl.authorizationCheck:#NOT_REQUIRED
       @EndUserText.label: 'Projection View Travel Analytical Table'
-      define root view entity TEST_C_TRAVEL_ANA_MI
+      define root view entity <your projection view>
         provider contract transactional_query
-        as projection on TEST_I_TRAVEL_ANA_MI
+        as projection on <your interface view>
       {
         key TravelUuid,
              TravelId,
@@ -106,7 +106,7 @@ This guide explains the steps required to...
 
    2.3. A metadata extension
 
-      Based on your projection view, create a metadata extension and add the following code:
+      Based on your projection view, create a metadata extension and and adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
@@ -116,7 +116,7 @@ This guide explains the steps required to...
       @UI.headerInfo.title.value: 'TravelId'
       @UI.headerInfo.description.type: #STANDARD
       @UI.headerInfo.description.value: 'TravelId'
-      annotate entity TEST_C_TRAVEL_ANA_MI with
+      annotate entity <your projection view> with
       {
         @UI.hidden: true
         @EndUserText.label: 'Travel UUID'
