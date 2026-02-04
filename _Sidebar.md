@@ -9,6 +9,7 @@
 	- [Flight Reference Scenario on GitHub](https://github.com/SAP-samples/abap-platform-refscen-flight/tree/ABAP-platform-cloud)
 	- [Flight Reference Scenario in the System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight?version=active&sap-client=100) in the package `/DMO/FLIGHT`
 - [RAP Documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal
+- [RAP on SAP Community](https://pages.community.sap.com/topics/abap/rap)
 - [ABAP Cheat Sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - The RAP Experts present at the event - get in touch! 
 
