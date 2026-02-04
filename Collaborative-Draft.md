@@ -1,6 +1,6 @@
 ## Feature Overview
 
-The _Collaborative Draft_ feature, released with 2508, enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
+The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
 
 The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _RAP_ _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
