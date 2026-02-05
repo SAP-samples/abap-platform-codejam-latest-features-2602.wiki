@@ -1,8 +1,42 @@
 ## Feature Overview
-Cross-BO draft enablement allows to edit multiple related business objects and the use of Draft Scope ensures consistency across related draft instances at the same time. The dependent draft BO does not orchestrate its own draft actions, instead all draft operations are delegated to the principal. When an instance of the principal (independent) draft BO is set to edit mode and thus set to draft, all related instances of the dependent draft BO are set to draft as well. The activation of the draft instances from the principal is also effective for all related dependent instances.
-This guide gives you instructions on how to create a Cross-BO Scenario with Draft Scope enablement.
+
+Cross-BO draft enablement allows to edit multiple related business objects and the use of _Draft Scope_ ensures consistency across related draft instances at the same time. The dependent draft BO does not orchestrate its own draft actions, instead all draft operations are delegated to the principal draft BO. When an instance of the principal (independent) draft BO is set to edit mode and thus set to draft, all related instances of the dependent draft BO are set to draft as well. The activation of the draft instances from the principal is also effective for all related dependent instances.
+This guide gives you instructions on how to create a Cross-BO Scenario with _Draft Scope_ enablement.
 
 ### Further Reading
+
+[Draft Scope Definition in Cross-BO Scenarios](https://help.sap.com/docs/abap-cloud/abap-rap/cross-bo-draft-enablement) on the SAP Help Portal in the *Learn* section of the ABAP RESTful Application Programming Model guide.
 ### Availability
+
+This feature is available for the following products:
+
+- SAP BTP, ABAP environment as of **2508**
+- SAP S/4HANA Cloud as of **2508**
+- SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**
 ## Development Guide
+
+This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
+1. Use a generator to create two separate RAP BOs that are exposed as a OData V4 UI Services
+2. Implementing a _draft scope_ by Defining one of the BOs as principal, and the other as dependent draft BO
 ### Prerequisites
+
+- Access to the [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home) in a SAP BTP ABAP environment
+- Know your participant number, so you can identify your development package in the ABAP System
+- Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
+
+### 1. Generate Business Object A
+
+Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+
+The goal is to...
+- generate a draft-enabled RAP BO,
+- and expose it as an OData V4 UI Service.
+
+The entities and data fields you want to use for your application are entirely up to you, but to experience the _Draft Scope_ feature, it would make sense to have some editable data fields.
+
+Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
+> Create a transactional application for a travel agency. Create a root entity for travels. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
+
+After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
+
+Repeat this process for you second BO
