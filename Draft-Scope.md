@@ -26,7 +26,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### 1. Generate two separate Business Objects
 
-In this example, we will create the BOs Agency and Travel.
+In this example, we will create the two separate, draft-enabled BOS _Agency_ and _Travel_.
 
 You can generate your BOs using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
 
