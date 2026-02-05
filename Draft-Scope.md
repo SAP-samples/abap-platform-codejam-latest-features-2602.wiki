@@ -24,19 +24,18 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
-### 1. Generate Business Object A
+### 1. Generate two separate Business Objects
 
-Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+In this example, we will create the BOs Agency and Travel.
 
-The goal is to...
-- generate a draft-enabled RAP BO,
-- and expose it as an OData V4 UI Service.
+You can generate your BOs using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
 
-The entities and data fields you want to use for your application are entirely up to you, but to experience the _Draft Scope_ feature, it would make sense to have some editable data fields.
+The entities and data fields you want to use for your application are entirely up to you, but to experience the _Draft Scope_ feature, it would make sense to have some editable data fields. 
 
-Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
-> Create a transactional application for a travel agency. Create a root entity for travels. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
+For the first BO, your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
+> Create a transactional application for a travel agencies. Create a root entity for agencies. Add some fields like agency_id, name, city, country_code an web_adress. Create all repository objects with the prefix 'XX_' and the suffix '###'.
 
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
-Repeat this process for you second BO
+Repeat this process for you second BO. Your prompt could look like this:
+> Create a transactional application for travels. Create a root entity for travel. Add some fields like travel_id, begin_date, end_date, total_price, currency_code and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
