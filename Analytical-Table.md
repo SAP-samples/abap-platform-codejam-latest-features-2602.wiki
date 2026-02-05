@@ -270,7 +270,7 @@ If you get stuck or need a reference point, you may always refer to this [simple
 ## Feature Enhancement Ideas
 
 
-Based on your database table, you can also create a transactional business object with the aid of the [OData UI Service from Scratch](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch).
+Based on your database table, you can also create a transactional business object with the aid of the [OData UI Service](https://help.sap.com/docs/abap-cloud/abap-rap/wizards-based-on-development-object-c8c925318d1448d7bd66dc483fc7b03a).
 
 
 ## Feedback
