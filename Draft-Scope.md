@@ -49,3 +49,7 @@ Launch the Fiori Elements App Preview from the Service Binding artifact of your 
 ### Reference Scenario
 
 If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/businessservices/bindings/%2fdmo%2fui_travel_o4_cd?version=active&sap-client=100) in the package `/DMO/FLIGHT_XBO`, showcasing the Draft Scope feature.
+
+## Feedback
+
+- We appreciate your feedback. See [Tell Us what You Think](./../../blob/main/README.md#tell-us-what-you-think).
