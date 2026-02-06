@@ -37,8 +37,10 @@ For the first BO, your prompt could look like this, where `XX` are your initials
 
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
-Repeat this process for you second BO. Your prompt could look like this:
-> Create a transactional application for travels. Create a root entity for travel. Add some fields like travel_id, begin_date, end_date, total_price, currency_code and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
+Repeat this process for you second BO. 
+Note that in the second BO, you need to include a dedicated field to hold the foreign keys from BO one.
+Your prompt could look like this:
+> Create a transactional application for travels. Create a root entity for travel. Add some fields like travel_id, begin_date, end_date, total_price, currency_code and description with meaningful names. Add an additional field agency_uuid to hold foreign keys. Create all repository objects with the prefix 'XX_' and the suffix '###'.
 
 ### 2. Add a Draft Scope to your BOs
 
