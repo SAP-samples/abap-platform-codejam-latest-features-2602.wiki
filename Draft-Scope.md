@@ -44,7 +44,7 @@ Repeat this process for you second BO. Your prompt could look like this:
 
 Follow the guide for [Developing Cross-BO Scenarios with Draft Scope](https://help.sap.com/docs/abap-cloud/abap-rap/developing-transactional-apps-with-draft-enabled-cross-bo-capabilities) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal.
 
-Launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BOs to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
+Launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BOs to verify that the UI service works end-to-end as expected and experience the Draft Scope in action.
 
 ### Reference Scenario
 
