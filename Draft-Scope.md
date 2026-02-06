@@ -40,8 +40,12 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 Repeat this process for you second BO. Your prompt could look like this:
 > Create a transactional application for travels. Create a root entity for travel. Add some fields like travel_id, begin_date, end_date, total_price, currency_code and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
 
-### 2. Add a Draft Scope Capabilities to your BOs
+### 2. Add a Draft Scope to your BOs
 
 Follow the guide for [Developing Cross-BO Scenarios with Draft Scope](https://help.sap.com/docs/abap-cloud/abap-rap/developing-transactional-apps-with-draft-enabled-cross-bo-capabilities) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal.
 
-Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BOs to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
+Launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BOs to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
+
+### Reference Scenario
+
+If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/businessservices/bindings/%2fdmo%2fui_travel_o4_cd?version=active&sap-client=100) in the package `/DMO/FLIGHT_XBO`, showcasing the Draft Scope feature.
