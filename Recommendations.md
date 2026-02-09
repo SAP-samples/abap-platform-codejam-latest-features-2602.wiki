@@ -76,6 +76,8 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
 
 We have provided an intelligent scenario for your use. In Chapter [Example: Implementing Generative AI Features for RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/example-implementing-generative-ai-features-for-rap-recommendations?state=DRAFT), you will find detailed instructions on establishing a connection to your intelligent scenario. Please replace the placeholder `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
 
+#### 2.3 Take a Look at the Results
+
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
 
 ### Reference Scenario
