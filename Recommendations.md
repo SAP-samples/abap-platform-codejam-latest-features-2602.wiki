@@ -52,7 +52,7 @@ Follow the guide for [Adding RAP Recommendations](https://help.sap.com/docs/abap
 
 #### 2.1 Addition to Chapter - Adding Value Help
 
-To add a value help definition for the "Destination" and "Accommodation" fields, please consult the chapter [Adding Value Help](https://help.sap.com/docs/abap-cloud/abap-rap/providing-value-help?locale=en-US). The syntax for both fields can be applied as follows:
+To add a value help definition for the "Destination" and "Accommodation" fields, please consult the chapter [Adding Value Help](https://help.sap.com/docs/abap-cloud/abap-rap/providing-value-help?locale=en-US). The annotation for both fields can be defined as follows:
 
 **Field `Destination`**
 
