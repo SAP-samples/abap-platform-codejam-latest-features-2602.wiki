@@ -50,7 +50,7 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 
 Follow the guide for [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Recommendations to your BO.
 
-**Addition to Chapter - Adding Value Help**
+#### 2.1 Addition to Chapter - Adding Value Help
 
 To add a value help definition for the "Destination" and "Accommodation" fields, please consult the chapter [Adding Value Help](https://help.sap.com/docs/abap-cloud/abap-rap/providing-value-help?locale=en-US). The syntax for both fields can be applied as follows:
 
@@ -72,7 +72,7 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
                                   }]
 ```
 
-**Addition to Chapter - Example: Implementing Generative AI Features for RAP Recommendations**
+#### 2.2 Addition to Chapter - Example: Implementing Generative AI Features for RAP Recommendations
 
 We have provided an intelligent scenario for your use. In Chapter [Example: Implementing Generative AI Features for RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/example-implementing-generative-ai-features-for-rap-recommendations?state=DRAFT), you will find detailed instructions on establishing a connection to your intelligent scenario. Please replace the placeholder `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
 
