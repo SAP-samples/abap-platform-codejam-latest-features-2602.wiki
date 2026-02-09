@@ -7,6 +7,14 @@ This feature introduces **AI-driven enhancements to the RAP framework**, enablin
 - [RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Learn_ section
 - [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Developing_ section
 
+### Availability
+
+This feature is available for the following products:
+
+- SAP BTP, ABAP environment as of **2602**
+- SAP S/4HANA Cloud as of **2602**
+- SAP S/4HANA and SAP S/4HANA Cloud, private edition expected with **2027**
+
 ---
 ## Development Guide
 
