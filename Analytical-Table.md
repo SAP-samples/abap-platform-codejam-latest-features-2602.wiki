@@ -17,7 +17,7 @@ This feature is available for the following products:
 
 - SAP BTP, ABAP environment as of **2511**
 - SAP S/4HANA Cloud as of **2511**
-- SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**
+- SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2027**
 
 ---
 ## Development Guide
