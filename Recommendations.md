@@ -54,7 +54,7 @@ Follow the guide for [Adding RAP Recommendations](https://help.sap.com/docs/abap
 
 To add a value help definition for the "Destination" and "Accommodation" fields, please consult the chapter [Adding Value Help](https://help.sap.com/docs/abap-cloud/abap-rap/providing-value-help?locale=en-US). The syntax for both fields can be applied as follows:
 
-**Field Destination**
+**Field `Destination`**
 
 ```
 @Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_dst_rc_h_99',
@@ -63,7 +63,7 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
                                   }]
 ```
 
-**Field Accommodation**
+**Field `Accommodation`**
 
 ```
 @Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_cc_rc_h_99',
