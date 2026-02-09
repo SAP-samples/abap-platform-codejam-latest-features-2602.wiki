@@ -36,7 +36,7 @@ The goal is to...
 - generate a draft-enabled RAP BO,
 - and expose it as an OData V4 UI Service.
 
-The entities and data fields you want to use for your application are entirely up to you, but to experience the Recommendation feature, it would make sense to have one field as a input field for the AI to process and an output field where you can add a value help to.
+The entities and data fields you want to use for your application are entirely up to you, but to experience the Recommendation feature, it would make sense to have one field as a input field (e.g. `Description`) for the AI to process and an output field (e.g. `Destination`) where you can add a value help to.
 
 Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
 > Create a transactional application for a travel agency. Create a root entity for travels. Add some fields like description, destination and accommodation with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
