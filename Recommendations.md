@@ -48,7 +48,7 @@ Once again, launch the Fiori Elements App Preview from the Service Binding artif
 
 ### Reference Scenario
 
-If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight_rec?version=active&sap-client=100) in the package `/DMO/FLIGHT_REC`, showcasing the Recommendations feature.
+If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflght_99_rec?version=active&sap-client=100) in the package `/DMO/FLIGHT_REC`, showcasing the Recommendations feature.
 
 ---
 
