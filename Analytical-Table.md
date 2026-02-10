@@ -34,7 +34,7 @@ This guide explains the steps required to...
 
 ### 1. Create a Read-only Business Object Based on an Existing Database Table
 
-1. In your development package in the ABAP system, find the already existing database table ZATRVL_ANA_### that was provided for you.
+1. In your development package in the ABAP system, find the already existing database table ZATRVL_ANA_### (### corresponds to your group number) that was provided for you.
 2. Based on this database table, create the following development objects for a read-only business object:
 
    2.1. An interface view
