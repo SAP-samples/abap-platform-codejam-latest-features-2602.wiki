@@ -24,6 +24,9 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### Prerequisites
 
+>[!Note]
+> We had to change the system to get the AI connection running to **AI2**
+
 - Access to the [AI2 ABAP System](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com/) in a SAP BTP ABAP environment
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
