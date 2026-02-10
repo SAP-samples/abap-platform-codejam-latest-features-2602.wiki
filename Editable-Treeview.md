@@ -38,7 +38,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
 ### Create your BO with hierarchical relationships 
-Follow the guide for [Developing Apps with Hierarchical Data Structure with Draft Capabilities](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to create a business object with hierarchical data structures step-by-step. 
+Follow the guide for [Developing Apps with Hierarchical Data Structure with Draft Capabilities](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the _Develop_ section of the RAP documentation on the SAP Help Portal to create a business object with hierarchical data structures step-by-step. 
 
 ### Reference Scenario
 If you get stuck or need a reference point, you may always refer to this >>Reference Scenario<< (insert link) already present in the ABAP System, showcasing the Editable Treeview feature.
