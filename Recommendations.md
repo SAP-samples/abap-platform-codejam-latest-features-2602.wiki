@@ -25,7 +25,7 @@ This guide provides links to official documentation on the SAP Help Portal, that
 ### Prerequisites
 
 >[!Note]
-> We had to change the system to get the AI connection running to **AI2**
+> Please be informed that the system has been transitioned from AI5 to **AI2** to demonstrate the AI connection.
 
 - Access to the [AI2 ABAP System](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com/) in a SAP BTP ABAP environment
 - Know your participant number, so you can identify your development package in the ABAP System
