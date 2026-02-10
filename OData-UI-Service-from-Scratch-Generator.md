@@ -15,11 +15,11 @@ The goal is to:
 * get familiar with the OData UI Service from Scratch generator  
 * use it continuously as a helping tool when you need to build a RAP BO 
 
-## 1. Get familiar with OData UI Service from Scratch Wizard
+## 1. Get familiar with OData UI Service from Scratch Wizard Generator
 
 For general information about the wizard  [General Information](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch). 
 
-## 2. Learn how to use OData UI Service from Scratch Wizard
+## 2. Learn how to use OData UI Service from Scratch Generator
 
 To start using the wizard, follow the guide in [Using the Odata UI Service from Scratch](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard)
 
