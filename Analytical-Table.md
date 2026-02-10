@@ -255,7 +255,7 @@ This guide explains the steps required to...
 
    2.5. A service binding
    
-   Based on your service definition create a service binding with an OData V4 UI Service.
+   Based on your service definition, create a service binding with an OData V4 UI Service.
 
 ### 2. Add Analytical Table Capabilities
 
