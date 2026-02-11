@@ -53,5 +53,5 @@ If you get stuck or need a reference point, you may always refer to this [simple
 
 ## Feedback
 
-- We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
+- We appreciate your feedback. See [Tell Us what You Think](./../main/README.md#tell-us-what-you-think).
 - We appreciate your feedback. See [Tell Us what You Think](./../blob/main/CodeJam-2602#tell-us-what-you-think).
