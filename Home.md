@@ -8,4 +8,4 @@ These Wiki pages provide you with walk-through tutorials for
 
 ### Developer facilitators: 
 * [Documentation Chat](././Documentation-Chat)
-* [OData UI Service from Scratch](././OData-UI-Service-from-Scratch)
+* [OData UI Service from Scratch](././OData-UI-Service-from-Scratch-Generator)
