@@ -44,11 +44,11 @@ Follow the guide for [Developing Apps with Hierarchical Data Structure with Draf
 > When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency (in reference scenario would be /DMO/C_AgencyTP_HD) as an artifact. You can refer to the reference scenario, namely /DMO/C_AGENCYTP_HD. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
 
 ### Reference Scenario
-If you get stuck or need a reference point, you may always refer to this >>Reference Scenario<< (insert link) already present in the ABAP System, showcasing the Editable Treeview feature.
+If you get stuck or need a reference point, you may always refer to this `/DMO/FLIGHT_HIERARCHY_DRAFT` already present in the ABAP System, showcasing the Editable Treeview feature.
 ***
 
 ## Feature Enhancement Ideas
-You can also create a RAP Service with the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST) and add hierarchical relationships to the data model and the treeview-specific behavior to the existing UI service.  
+You can also create a RAP Service with the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST) and add hierarchical relationships to the data model and the treeview-specific behavior to the existing UI service. Be aware that the generator always created UUID-field as keys and that this might lead to difficulties setting up the hierarchy. 
 
 ## Feedback
 - We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
