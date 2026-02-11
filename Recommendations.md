@@ -44,11 +44,7 @@ After generating your BO, you should try to launch the Fiori Elements App Previe
 
 For detailed information, follow the documentation for generating a UI Service: [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST).
 
-### 2. Add Recommendations to your BO
-
-Modify your BO to include recommendations.
-
-#### 2.1 Addition to Chapter - Adding Value Help
+### 2. Add Value Help to your BO
 
 To add a value help definition for the "Destination" and "Accommodation" fields, the annotation for both fields can be defined as follows:
 
@@ -74,15 +70,19 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
 
 Check the detailed guide for Adding Value Help: [Adding Value Help](https://help.sap.com/docs/abap-cloud/abap-rap/providing-value-help?locale=en-US).
 
-#### 2.2 Addition to Chapter - Example: Implementing Generative AI Features for RAP Recommendations
+### 3. Add Recommendations to your BO
 
-We have provided an intelligent scenario for your use. Replace the placeholder `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
+Modify your BO to include recommendations.
 
-#### 2.3 Now Follow the Guide
+#### 3.1 Addition to Chapter - Example: Implementing Generative AI Features for RAP Recommendations
+
+We have provided an intelligent scenario for your use. Replace the placeholder meantioned in the guide `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
+
+#### 3.2 Now Follow the Guide
 
 To add Recommendations to your BO, use the guidelines provided in the following document: [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT).
 
-#### 2.4 Take a Look at the Results
+#### 3.3 Take a Look at the Results
 
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
 
