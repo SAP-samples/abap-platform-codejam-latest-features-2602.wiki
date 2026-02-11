@@ -78,13 +78,13 @@ Check the detailed guide for Adding Value Help: [Adding Value Help](https://help
 
 We have provided an intelligent scenario for your use. Replace the placeholder `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
 
-Follow the example guide for implementing AI features: [Example: Implementing Generative AI Features for RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/example-implementing-generative-ai-features-for-rap-recommendations?state=DRAFT).
-
-#### 2.3 Take a Look at the Results
-
-Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
+#### 2.3 Now Follow the Guide
 
 To add Recommendations to your BO, use the guidelines provided in the following document: [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT).
+
+#### 2.4 Take a Look at the Results
+
+Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
 
 ### Reference Scenario
 
