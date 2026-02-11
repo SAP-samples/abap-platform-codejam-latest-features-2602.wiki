@@ -19,12 +19,9 @@ This guide provides the steps required to:
 
 ### Prerequisites
 
->[!Note]
-> Please be informed that the system has been transitioned from AI5 to **AI2** to demonstrate the AI connection.
-
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT).
 - Know your participant number, so you can identify your development package in the ABAP System.
-- Access to the AI2 ABAP System in a SAP BTP ABAP environment: [AI2 ABAP System](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com/)
+- Access to the AI5 ABAP System in a SAP BTP ABAP environment: [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/)
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
@@ -51,7 +48,7 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
 **Field `Destination`**
 
 ```
-@Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_dst_rc_h_99',
+@Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_dest_rec_h',
                                                element: 'CountryName'
                                              }
                                   }]
@@ -61,7 +58,7 @@ To add a value help definition for the "Destination" and "Accommodation" fields,
 **Field `Accommodation`**
 
 ```
-@Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_cc_rc_h_99',
+@Consumption.valueHelpDefinition: [{ entity: { name: '/dmo/c_acc_rec_h',
                                                element: 'AccName'
                                              }
                                   }]
@@ -76,7 +73,7 @@ Modify your BO to include recommendations.
 
 #### 3.1 Addition to Chapter - Example: Implementing Generative AI Features for RAP Recommendations
 
-We have provided an intelligent scenario for your use. Replace the placeholder meantioned in the guide `MyIntelligentScen` with the scenario identifier `ZINTS_RAP120`.
+We have provided an intelligent scenario for your use. Replace the placeholder meantioned in the guide `MyIntelligentScen` with the scenario identifier `ZDMO_CODE_JAM`. (Model gpt-4o)
 
 #### 3.2 Now Follow the Guide
 
