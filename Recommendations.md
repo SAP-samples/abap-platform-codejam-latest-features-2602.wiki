@@ -23,8 +23,8 @@ This guide provides the steps required to:
 > Please be informed that the system has been transitioned from AI5 to **AI2** to demonstrate the AI connection.
 
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT).
-- Access to the AI2 ABAP System in a SAP BTP ABAP environment: [AI2 ABAP System](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com/)
 - Know your participant number, so you can identify your development package in the ABAP System.
+- Access to the AI2 ABAP System in a SAP BTP ABAP environment: [AI2 ABAP System](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com/)
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
