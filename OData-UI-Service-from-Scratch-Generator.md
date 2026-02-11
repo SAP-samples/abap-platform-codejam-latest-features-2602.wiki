@@ -27,7 +27,7 @@ To start using the wizard, follow the guide in [Using the Odata UI Service from 
 
 OData UI Service from Scratch Generator should be your helping hand, so feel free to test exploratively, give various prompts and be creative! 
 
-## Feature Enhancement Ideas
+
 ## Feedback
 
 - We appreciate your feedback. See [Tell Us what You Think](./../../blob/main/README.md#tell-us-what-you-think).
