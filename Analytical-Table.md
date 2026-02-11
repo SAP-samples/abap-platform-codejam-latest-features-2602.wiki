@@ -277,4 +277,4 @@ Based on your database table, you can also create a transactional draft-enabled 
 
 ## Feedback
 
-- We appreciate your feedback. See [Tell Us what You Think](./../../blob/main/README.md#tell-us-what-you-think).
+- We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
