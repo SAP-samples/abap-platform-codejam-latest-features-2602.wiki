@@ -30,4 +30,4 @@ OData UI Service from Scratch Generator should be your helping hand, so feel fre
 
 ## Feedback
 
-- We appreciate your feedback. See [Tell Us what You Think](./../../blob/main/README.md#tell-us-what-you-think).
+- We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
