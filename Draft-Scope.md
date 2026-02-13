@@ -55,4 +55,4 @@ Launch the Fiori Elements App Preview from the Service Binding artifact of your 
 
 ## Feedback
 
-- We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
+We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
