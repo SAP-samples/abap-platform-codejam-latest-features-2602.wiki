@@ -41,7 +41,8 @@ This guide explains the steps required to...
 
    2.1. An interface view
 
-      Based on your database table, create an interface view and adapt your code similar to the following:
+      Based on your database table, create a CDS view that publishes all the fields (interface view). You can adhere to the following naming convention
+      for this artifact: Z_I_TRVL_ANA_###. Adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
