@@ -2,6 +2,8 @@
 
 The _RAP Analytical Table_ is a kind of data visualization on an SAP Fiori UI that contains a set of structured data and provides several possibilities for aggregating the data.
 
+![image](https://github.tools.sap/user-attachments/assets/f66bb3b2-5c00-4568-bd2e-c4f931ece6a7)
+
 The purpose of this guide is to provide you with basic instructions on how to use read-only RAP Analytical Tables in OData V4. The HelpPortal documentation draft guides you through every step by adjusting your artifacts with the required aggregation annotations. Finally, you will be able to see the results via the ADT Preview. 
 
 For this task, you are provided with an already existing database table, since you will create a read-only business object and therefore can't create data on your own on the Fiori UI. Generally, the database table you want to use for your application is entirely up to you, but in order to experience the Analytical Table feature, it is necessary to have analytical data on which you can perform the analytical aggregations.
