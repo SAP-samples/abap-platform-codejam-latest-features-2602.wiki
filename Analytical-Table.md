@@ -112,7 +112,8 @@ This guide explains the steps required to...
 
    2.3. A metadata extension
 
-      Based on your projection view, create a metadata extension and and adapt your code similar to the following:
+      Based on your projection view, create a metadata extension. You can adhere to the following naming convention for this artifact: Z_C_TRVL_ANA_###.
+      Adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
