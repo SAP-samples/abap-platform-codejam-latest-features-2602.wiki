@@ -8,6 +8,8 @@ The purpose of this guide is to provide you with basic instructions on how to us
 
 For this task, you are provided with an already existing database table, since you will create a read-only business object and therefore can't create data on your own on the Fiori UI. Generally, the database table you want to use for your application is entirely up to you, but in order to experience the Analytical Table feature, it is necessary to have analytical data on which you can perform the analytical aggregations.
 
+>#### :bulb:  Development Effort: **S**  :bulb:
+
 ### Further Reading
 
 - [Concept documentation for RAP Analytical Table](https://help.sap.com/docs/abap-cloud/abap-rap/using-aggregate-data-in-sap-fiori-apps) on the SAP Help Portal in the _Learn_ section
@@ -21,8 +23,17 @@ This feature is available for the following products:
 - SAP S/4HANA Cloud as of **2511**
 - SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2027**
 
+
+
+### Reference Scenario
+
+If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight_ana?version=active&sap-client=100) in the package `/DMO/FLIGHT_ANA`, showcasing the RAP Analytical Table feature.
+
 ---
 ## Development Guide
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_ANA_###`
 
 This guide explains the steps required to...
 1. Create a read-only RAP BO based on a provided Database Table.
@@ -36,13 +47,13 @@ This guide explains the steps required to...
 
 ### 1. Create a Read-only Business Object Based on an Existing Database Table
 
-1. In your development package ZDEVELOPER_### in the ABAP system, find the already existing subpackage ZDEVELOPER_ANA_### with the database table ZATRVL_ANA_### that was provided for you (### corresponds to your group number).
+1. In your development package ZDEVELOPER_### in the ABAP system, find the already existing subpackage ZDEVELOPER_ANA_### with the database table ZATRVL_ANA_### that was provided for you (### corresponds to your participant number).
 2. Based on this database table, create the following development objects for a read-only business object:
 
    2.1. An interface view
 
-      Based on your database table, create a CDS view that publishes all the fields (interface view). You can adhere to the following naming convention
-      for this artifact: Z_I_TRVL_ANA_###. Adapt your code similar to the following:
+      Based on your database table, create a CDS view that publishes all fields (interface view) from the database table. You can adhere to the following naming convention
+      for this artifact: `Z###I_TRVL_AT`. Adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
@@ -74,7 +85,7 @@ This guide explains the steps required to...
    2.2. A consumption view / projection view
 
       Based on your interface view, create a projection view. You can adhere to the following naming convention
-      for this artifact: Z_C_TRVL_ANA_###. Adapt your code similar to the following:
+      for this artifact: `Z###C_TRVL_AT`. Adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
 
@@ -112,7 +123,7 @@ This guide explains the steps required to...
 
    2.3. A metadata extension
 
-      Based on your projection view, create a metadata extension. You can adhere to the following naming convention for this artifact: Z_C_TRVL_ANA_###.
+      Based on your projection view, create a metadata extension. You can adhere to the following naming convention for this artifact: `Z###C_TRVL_AT`.
       Adapt your code similar to the following:
       <details>
       <summary>Click to expand code</summary>
@@ -268,9 +279,6 @@ As soon as you have created all your development objects, follow the steps in th
 
 
 
-### Reference Scenario
-
-If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight_ana?version=active&sap-client=100) in the package `/DMO/FLIGHT_ANA`, showcasing the RAP Analytical Table feature.
 
 ---
 
