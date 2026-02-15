@@ -21,6 +21,9 @@ This feature is available for the following products:
 - SAP S/4HANA Cloud as of **2508**
 - SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**
 
+### Reference Scenario
+
+If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/businessservices/bindings/%2fdmo%2fui_travel_o4_cd?version=active&sap-client=100) in the package `/DMO/FLIGHT_COLLDRAFT`, showcasing the Collaborative Draft feature.
 ---
 ## Development Guide
 
@@ -64,9 +67,7 @@ Once again, launch the Fiori Elements App Preview from the Service Binding artif
 > [!Tip]
 > What about inviting other participants, or the experts present in the session, to collaborate with you on a draft?
 
-### Reference Scenario
 
-If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/businessservices/bindings/%2fdmo%2fui_travel_o4_cd?version=active&sap-client=100) in the package `/DMO/FLIGHT_COLLDRAFT`, showcasing the Collaborative Draft feature.
 
 ---
 
