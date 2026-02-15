@@ -2,6 +2,13 @@
 
 This feature introduces **AI-driven enhancements to the RAP framework**, enabling users of a Fiori application **to benefit from intelligent recommendations when interacting with draft instances** of business objects, much like the seamless AI assistance experienced in modern digital platforms. Through the integration of the ABAP AI SDK, **AI capabilities** are **embedded directly into the application**, **enriching the traditional value help functionality with context-aware suggestions.**
 
+>#### :bulb:  Development Effort: **S**  :bulb:
+
+### Further Reading
+
+- [RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Learn_ section.
+- [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Developing_ section.
+
 ### Availability
 
 This feature is available for the following products:
@@ -13,6 +20,9 @@ This feature is available for the following products:
 ---
 ## Development Guide
 
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Recommendations in AI5: `ZDEVELOPER_RECOMM_###`
+
 This guide provides the steps required to:
 1. Create a RAP BO that is exposed as an OData V4 UI Service with a generator.
 2. Add Recommendations for the exposed BO.
@@ -23,6 +33,10 @@ This guide provides the steps required to:
 - Know your participant number, so you can identify your development package in the ABAP System.
 - Access to the AI5 ABAP System in a SAP BTP ABAP environment: [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/)
 
+### Reference Scenario
+
+If you get stuck or need a reference point, you may refer to this simple Reference Scenario showcasing the Recommendations feature: [simple Reference Scenario](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflght_99_rec?version=active&sap-client=100) in the package `/DMO/FLIGHT_REC`.
+
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
 Generate your UI Service using the OData UI Service wizard. The goal is to:
@@ -31,8 +45,8 @@ Generate your UI Service using the OData UI Service wizard. The goal is to:
 
 The entities and data fields you want to use for your application are entirely up to you, but to experience the Recommendation feature, it would make sense to have one field as an input field (e.g. `Description`) for the AI to process and an output field (e.g. `Destination`) where you can add a value help to.
 
-Your prompt could look like this, where `XXX` is your assigned participant number:
-> Create a transactional application for a travel agency. Create a root entity for travels. Add some fields like description, destination and accommodation with meaningful names. Create all repository objects with the prefix 'XXX' and the suffix '_RE'.
+Your prompt could look like this, where `###` is your assigned participant number:
+> Create a transactional application for a travel agency. Create a root entity for travels. Add some fields like description, destination and accommodation with meaningful names. Create all repository objects with the prefix '###' and the suffix '_RE'.
 
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify that the UI Service works as expected end-to-end.
 
@@ -82,15 +96,6 @@ To add Recommendations to your BO, use the guidelines provided in the following 
 #### 3.3 Take a Look at the Results
 
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Recommendations feature in action.
-
-### Reference Scenario
-
-If you get stuck or need a reference point, you may refer to this simple Reference Scenario showcasing the Recommendations feature: [simple Reference Scenario](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflght_99_rec?version=active&sap-client=100) in the package `/DMO/FLIGHT_REC`.
-
-### Further Reading
-
-- [RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Learn_ section.
-- [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Developing_ section.
 
 ---
 
