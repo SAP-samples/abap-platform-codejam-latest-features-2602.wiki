@@ -16,6 +16,8 @@ Common business scenarios for this functionality are:
 
 This guide assists you in developing a hierarchy-based CDS model and and treeview-specific behavior. 
 
+>#### :bulb:  Development Effort: **L**  :bulb:
+
 ### Further Reading
 
 - [Concept documentation for Editable Treeview](https://help.sap.com/docs/abap-cloud/abap-rap/treeviews?locale=en-US) on the SAP Help Portal in the _Learn_ section. 
@@ -26,11 +28,18 @@ This feature is available for the following products:
 - SAP S/4HANA Cloud as of **2502**
 - SAP S/4HANA and SAP S/4HANA Cloud, private edition as of **2025**
 
-
+### Reference Scenario
+If you get stuck or need a reference point, you may always refer to this `/DMO/FLIGHT_HIERARCHY_DRAFT` already present in the ABAP System, showcasing the Editable Treeview feature.
 
 ***
 
 ## Development Guide 
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_TREEVIEW_###`
+
+
+
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to establish hierarchical relationships in the data model and enhance the standard behavior of a RAP BO with treeview features. 
 ### Prerequisites
 - Access to the [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home) in a SAP BTP ABAP environment
@@ -43,8 +52,7 @@ Follow the guide for [Developing Apps with Hierarchical Data Structure with Draf
 >[!Note]
 > When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency (in reference scenario would be /DMO/C_AgencyTP_HD) as an artifact. You can refer to the reference scenario, namely /DMO/C_AGENCYTP_HD. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
 
-### Reference Scenario
-If you get stuck or need a reference point, you may always refer to this `/DMO/FLIGHT_HIERARCHY_DRAFT` already present in the ABAP System, showcasing the Editable Treeview feature.
+
 ***
 
 ## Feature Enhancement Ideas
