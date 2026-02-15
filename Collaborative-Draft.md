@@ -4,7 +4,9 @@ The _Collaborative Draft_ feature enables multiple users of a Fiori Application 
 
 The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _RAP_ _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
-You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly.
+You will also be provided with some pointers and ideas on how to expand your BO and enhance it with additional functionality, while having the opportunity to raise questions and address feedback directly. 
+
+>#### :bulb:  Development Effort: **S**  :bulb:
 
 ### Further Reading
 
@@ -21,6 +23,9 @@ This feature is available for the following products:
 
 ---
 ## Development Guide
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_COLLDRAFT_###`
 
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
 1. Create a RAP BO that is exposed as a OData V4 UI Service with a generator
@@ -42,8 +47,8 @@ The goal is to...
 
 The entities and data fields you want to use for your application are entirely up to you, but to experience the Collaborative Draft feature, it would make sense to have some editable data fields.
 
-Your prompt could look like this, where `XX` are your initials and `###` your assigned participant number:
-> Create a transactional application for a travel agency. Create a root entity for travels and a child entity for bookings. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix 'XX_' and the suffix '###'.
+Your prompt could look like this, where `###` is your assigned participant number:
+> Create a transactional application for a travel agency. Create a root entity for travels and a child entity for bookings. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix '###' and the suffix '_CD'.
 
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
