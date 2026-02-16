@@ -22,9 +22,6 @@ This feature is available for the following products:
 ---
 ## Development Guide
 
-> [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Recommendations in AI5: `ZDEVELOPER_RECOMM_###`
-
 This guide provides the steps required to:
 1. Create a RAP BO that is exposed as an OData V4 UI Service with a generator.
 2. Add Recommendations for the exposed BO.
@@ -40,6 +37,9 @@ This guide provides the steps required to:
 If you get stuck or need a reference point, you may refer to this simple Reference Scenario showcasing the Recommendations feature: [simple Reference Scenario](https://942665f4-0b3e-4a8b-b0dd-4440c9189d73.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflght_99_rec?version=active&sap-client=100) in the package `/DMO/FLIGHT_REC`.
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Recommendations in AI5: `ZDEVELOPER_RECOMM_###`
 
 Generate your UI Service using the OData UI Service wizard. The goal is to:
 - generate a draft-enabled RAP BO,
