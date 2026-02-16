@@ -6,8 +6,8 @@ This feature introduces **AI-driven enhancements to the RAP framework**, enablin
 
 ### Further Reading
 
-- [RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Learn_ section.
-- [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT) on the SAP Help Portal in the _Developing_ section.
+- [RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/recommendations?locale=en-US) on the SAP Help Portal in the _Learn_ section.
+- [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US) on the SAP Help Portal in the _Developing_ section.
 
 ### Availability
 
@@ -91,7 +91,7 @@ We have provided an intelligent scenario for your use. Replace the placeholder m
 
 #### 3.2 Now Follow the Guide
 
-To add Recommendations to your BO, use the guidelines provided in the following document: [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US&state=DRAFT).
+To add Recommendations to your BO, use the guidelines provided in the following document: [Adding RAP Recommendations](https://help.sap.com/docs/abap-cloud/abap-rap/defining-and-implementing-rap-recommendations?locale=en-US).
 
 #### 3.3 Take a Look at the Results
 
