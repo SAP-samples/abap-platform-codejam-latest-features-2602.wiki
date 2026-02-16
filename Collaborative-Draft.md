@@ -1,6 +1,6 @@
 ## Feature Overview
 
-The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time.
+The _Collaborative Draft_ feature enables multiple users of a Fiori Application to work simultaneously and collaboratively on the same draft instance of an entity, similar to co-working experiences one might be already used to from working with other state of the art web applications. The creator of a draft instance and all other authorized users are allowed to modify, activate, resume or discard the draft instance. To accomplish this, a permanent WebSocket-connection is established between the client and the ABAP Application Server to transfer data in real-time. It is also possible to invite other users to collaborate with you on a draft instance. However, an explicit invitation is not required to join a collaborative draft.
 
 The purpose of the guide is provide you with basic information on how to include the Collaborative Draft feature in a _RAP_ _Business Object_ (BO) that you generate with the _OData UI Service from Scratch_ generator.
 
@@ -42,32 +42,33 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
 
-Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Detailed information on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
-
 The goal is to...
 - generate a draft-enabled RAP BO,
 - and expose it as an OData V4 UI Service.
 
-The entities and data fields you want to use for your application are entirely up to you, but to experience the Collaborative Draft feature, it would make sense to have some editable data fields.
+The entities and data fields you want to use for your application are entirely up to you, but to experience the Collaborative Draft feature, you need some editable data fields.
 
 Your prompt could look like this, where `###` is your assigned participant number:
 > Create a transactional application for a travel agency. Create a root entity for travels and a child entity for bookings. Add some fields like end_date, start_date, total_price and description with meaningful names. Create all repository objects with the prefix '###' and the suffix '_CD'.
 
+Generate your UI Service using the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST). Step-by-step instructions on how to use the wizard can be found on the SAP Help Portal [here](https://help.sap.com/docs/abap-cloud/abap-rap/using-odata-ui-service-from-scratch-wizard?ai=true&locale=en-US&version=LATEST).
+
 After generating your BO, you should try to launch the Fiori Elements App Preview from the Service Binding artifact to verify, that the UI Service works as expected end-to-end.
 
->[!Note]
+> [!TIP]
 > If you are not very familiar with draft altogether, this would be a good opportunity to check the behavior of your application before adding Collaborative Draft capabilities.
 
 ### 2. Add Collaborative Draft Capabilities to your BO
+
+> [!IMPORTANT]
+> You don't have to concern yourself with role authorizations in this CodeJam. Your user is already equipped with all required business roles and catalogs to fully experience the Collaborative Draft.
 
 Follow the guide for [_Developing Transactional Apps with Collaborative Draft Capabilities_](https://help.sap.com/docs/abap-cloud/abap-rap/adding-collaboration-capability-to-draft-enabled-managed-business-object?ai=true&locale=en-US&version=LATEST) provided in the _Develop_ section of the [RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?ai=true&locale=en-US&version=LATEST) on the SAP Help Portal to add Collaborative Draft capabilities to your BO.
 
 Once again, launch the Fiori Elements App Preview from the Service Binding artifact of your now modified BO to verify that the UI service works end-to-end as expected and experience the Collaborative Draft in action.
 
-> [!Tip]
+> [!TIP]
 > What about inviting other participants, or the experts present in the session, to collaborate with you on a draft?
-
-
 
 ---
 
@@ -75,7 +76,9 @@ Once again, launch the Fiori Elements App Preview from the Service Binding artif
 
 - Combine Collaborative Draft with other features showcased in this CodeJam, for example, add Recommendations to your BO
 - Add Event-driven Side Effects to your BO, another feature that makes use of a WebSocket-connection
-- Add authorizations to your BO: e.g. restrict READ and EDIT based on an authorization-relevant field
+- Add authorizations to your BO, for example:
+  - Restrict READ and EDIT based on an authorization-relevant field
+  - Allow EDIT only for users with a specific business role
 
 ## Feedback
 
