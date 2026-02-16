@@ -29,9 +29,6 @@ If you get stuck or need a reference point, you may always refer to this [simple
 ---
 ## Development Guide
 
-> [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_COLLDRAFT_###`
-
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
 1. Create a RAP BO that is exposed as a OData V4 UI Service with a generator
 2. Enable Collaborative Draft capabilities for the exposed BO
@@ -43,6 +40,9 @@ This guide provides links to official documentation on the SAP Help Portal, that
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
 ### 1. Generate a Draft-Enabled OData V4 UI Service
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_COLLDRAFT_###`
 
 The goal is to...
 - generate a draft-enabled RAP BO,
