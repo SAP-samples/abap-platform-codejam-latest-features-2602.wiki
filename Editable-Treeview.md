@@ -35,23 +35,21 @@ If you get stuck or need a reference point, you may always refer to this `/DMO/F
 
 ## Development Guide 
 
-> [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_TREEVIEW_###`
-
-
-
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to establish hierarchical relationships in the data model and enhance the standard behavior of a RAP BO with treeview features. 
 ### Prerequisites
 - Access to the [AI5 ABAP System](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com/ui#Shell-home) in a SAP BTP ABAP environment
 - Know your participant number, so you can identify your development package in the ABAP System
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
-### Create your BO with hierarchical relationships 
+### Create your BO with hierarchical relationships
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_TREEVIEW_###`
+
 Follow the guide for [Developing Apps with Hierarchical Data Structure with Draft Capabilities](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the _Develop_ section of the RAP documentation on the SAP Help Portal to create a business object with hierarchical data structures step-by-step. 
 
 >[!Note]
 > When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency (in reference scenario would be /DMO/C_AgencyTP_HD) as an artifact. You can refer to the reference scenario, namely /DMO/C_AGENCYTP_HD. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
-
 
 ***
 
