@@ -20,10 +20,6 @@ This feature is available for the following products:
 
 ## Development Guide
 
-> [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Draft Scope in AI5: `ZDEVELOPER_DRAFTSCOPE_###`
-
-
 This guide provides links to official documentation on the SAP Help Portal, that contains the steps required to...
 1. Use a generator to create two separate RAP BOs that are exposed as a OData V4 UI Services
 2. Implementing a _draft scope_ by Defining one of the BOs as principal, and the other as dependent draft BO
@@ -39,6 +35,9 @@ This guide provides links to official documentation on the SAP Help Portal, that
 If you get stuck or need a reference point, you may always refer to this [simple Reference Scenario](https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com:443/sap/bc/adt/packages/%2fdmo%2fflight_xbo?version=active&sap-client=100) in the package `/DMO/FLIGHT_XBO`, showcasing the Draft Scope feature. Please do not modify these examples!
 
 ### 1. Generate two separate Business Objects
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Draft Scope in AI5: `ZDEVELOPER_DRAFTSCOPE_###`
 
 In this example, we will create the two separate, draft-enabled BOS _Agency_ and _Travel_.
 
