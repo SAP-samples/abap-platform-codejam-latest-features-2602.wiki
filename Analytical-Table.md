@@ -33,7 +33,7 @@ If you get stuck or need a reference point, you may always refer to this [simple
 ## Development Guide
 
 > [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_ANA_###`
+> For organization purposes, please use the pre-generated feature-specific package for Analytical Table in AI5: `ZDEVELOPER_ANA_###`
 
 This guide explains the steps required to...
 1. Create a read-only RAP BO based on a provided Database Table.
