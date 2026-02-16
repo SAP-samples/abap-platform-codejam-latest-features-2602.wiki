@@ -2,7 +2,7 @@
 
 This feature introduces **AI-driven enhancements to the RAP framework**, enabling users of a Fiori application **to benefit from intelligent recommendations when interacting with draft instances** of business objects, much like the seamless AI assistance experienced in modern digital platforms. Through the integration of the ABAP AI SDK, **AI capabilities** are **embedded directly into the application**, **enriching the traditional value help functionality with context-aware suggestions.**
 
-![image](images/ana_001_overview.png)
+![image](images/rec_001_overview.gif)
 
 >#### :bulb:  Development Effort: **L**  :bulb:
 
