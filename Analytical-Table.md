@@ -32,9 +32,6 @@ If you get stuck or need a reference point, you may always refer to this [simple
 ---
 ## Development Guide
 
-> [!IMPORTANT]  
-> For organization purposes, please use the pre-generated feature-specific package for Analytical Table in AI5: `ZDEVELOPER_ANA_###`
-
 This guide explains the steps required to...
 1. Create a read-only RAP BO based on a provided Database Table.
 2. Enable Analytical Table capabilities for the exposed BO (by providing links to the official documentation on the SAP Help Portal).
@@ -46,6 +43,9 @@ This guide explains the steps required to...
 - Make sure to have an up-to-date version of the _ABAP Development Tools in Eclipse_ (ADT)
 
 ### 1. Create a Read-only Business Object Based on an Existing Database Table
+
+> [!IMPORTANT]  
+> For organization purposes, please use the pre-generated feature-specific package for Analytical Table in AI5: `ZDEVELOPER_ANA_###`
 
 1. In your development package ZDEVELOPER_### in the ABAP system, find the already existing subpackage ZDEVELOPER_ANA_### with the database table ZATRVL_ANA_### that was provided for you (### corresponds to your participant number).
 2. Based on this database table, create the following development objects for a read-only business object:
