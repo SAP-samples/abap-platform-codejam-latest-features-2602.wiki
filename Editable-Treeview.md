@@ -46,7 +46,25 @@ This guide provides links to official documentation on the SAP Help Portal, that
 > [!IMPORTANT]  
 > For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_TREEVIEW_###`
 
+>[!Caution]
+> Before you start, please consider the following remarks: 
+- projection
+- high implementation effort for 
+   - early numbering exit (see ZVM_BP_R_AGENCYTP_HD or external unmanaged agencyID/employeeID given by user)
+   - copy action (complicated due to recursive, copy action optional) 
+   - You can use value helps views from /DMO/Package in projection layer(if you want to use value helps)
+
 Follow the guide for [Developing Apps with Hierarchical Data Structure with Draft Capabilities](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the _Develop_ section of the RAP documentation on the SAP Help Portal to create a business object with hierarchical data structures step-by-step. 
+
+>[!Caution]
+> Before you start, please consider the following remarks: 
+- projection
+- high implementation effort for 
+   - early numbering exit (see ZVM_BP_R_AGENCYTP_HD or external unmanaged agencyID/employeeID given by user)
+   - copy action (complicated due to recursive, copy action optional) 
+   - You can use value helps views from /DMO/Package in projection layer(if you want to use value helps)
+
+
 
 >[!Note]
 > When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency (in reference scenario would be /DMO/C_AgencyTP_HD) as an artifact. You can refer to the reference scenario, namely /DMO/C_AGENCYTP_HD. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
