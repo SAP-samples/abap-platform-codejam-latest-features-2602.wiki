@@ -47,27 +47,24 @@ This guide provides links to official documentation on the SAP Help Portal, that
 
 The Editable Treeview feature requires specific hierarchical data modeling. That is why, for this feature you are not going to use the `OData UI Service from Scratch` generator. Instead, you will create your BO manually to adopt it directly to the hierarchical set-up. 
 
-Before you switch to the step-by-step guide in the documentation, please consider the following points that are not described in full detail in the documentation: 
 
->[!Caution]
-> When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency. You can refer to the reference scenario artefact, namely /DMO/C_AGENCYTP_HD for your reference. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
-> The reference scenario includes two behavior feature that require high implementation effort in the behavior pool: 
-* The reference scenario defines `early internal numbering` and uses a complex determination logic for drawing key values. 
-- high implementation effort for 
-   - early numbering exit (see ZVM_BP_R_AGENCYTP_HD or external unmanaged agencyID/employeeID given by user)
-   - copy action (complicated due to recursive, copy action optional) 
-   - You can use value helps views from /DMO/Package in projection layer(if you want to use value helps)
+>[!Caution] 
+> Before you switch to the step-by-step guide in the documentation, please consider the following points.
+
+> * The documentation doesn't describe in full detail that you need a projection view entity for both entities (`Agency` and `Employee`).  When you reach the step [Creating the Projection Layer and Metadata Extension](https://help.sap.com/docs/abap-cloud/abap-rap/creating-consumption-view-and-business-services) before _Add projection in the behavior definition /DMO/C_AgencyTP_HD_ , please ensure to have the CDS Projection of your Agency. You can refer to the reference scenario artefact, namely /DMO/C_AGENCYTP_HD for your reference. After a successful activation of both CDS Projections (/DMO/C_AgencyTP_HD and /DMO/C_EmployeeTP_HD), you can continue with the step of _Add projection in the behavior definition /DMO/C_AgencyTP_HD_. 
+
+
+> * The reference scenario defines `early internal numbering` and uses a complex determination logic for drawing key values. To avoid extensive ABAP coding in the methods `earlynumbering_create` and `earlynumbering_cba_employee` you can either use external numbering (no numbering definition in the behavior definition) or use a simplified example of number retrieval directly from the database table, see `ZVM_BP_R_AGENCYTP_HD`. (This is not recommended in real business scenarios) 
+
+> * The copy action also has an extensive implementation due to the recursive approach. The copy action itself is an optional feature of the treeview to complete the UI sequence CUT, COPY, PASTE. The treeview also works without the copy action. 
+
+> * If you want to use value helps, as indicated in the documentation, you can consume the value help views from the reference scenarios and you don't have to create your own value help views.  
+
 
 > [!IMPORTANT]  
 > For organization purposes, please use the pre-generated feature-specific package for Collaborative Draft in AI5: `ZDEVELOPER_TREEVIEW_###`
 
->[!Caution]
-> Before you start, please consider the following remarks: 
-- projection
-- high implementation effort for 
-   - early numbering exit (see ZVM_BP_R_AGENCYTP_HD or external unmanaged agencyID/employeeID given by user)
-   - copy action (complicated due to recursive, copy action optional) 
-   - You can use value helps views from /DMO/Package in projection layer(if you want to use value helps)
+
 
 Follow the guide for [Developing Apps with Hierarchical Data Structure with Draft Capabilities](https://help.sap.com/docs/abap-cloud/abap-rap/editable-treeviews-development-process-in-overview?locale=en-US) provided in the _Develop_ section of the RAP documentation on the SAP Help Portal to create a business object with hierarchical data structures step-by-step. 
 
