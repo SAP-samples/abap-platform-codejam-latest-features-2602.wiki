@@ -10,6 +10,8 @@ The editable Treeview enables users to:
 * Reassign nodes to a different parent using drag-and-drop
 * Change the position of nodes within the same hierarchy level
 
+[Bild hier]
+
 Common business scenarios for this functionality are:
 * Organizational structures (e.g. organizational hierarchy: Manager → Employee)
 * Product structures (e.g. product hierarchy: Product → Module → Component)
