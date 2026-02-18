@@ -34,7 +34,7 @@ If you get stuck or need a reference point, you may always refer to this [simple
 
 This guide explains the steps required to...
 1. Create a read-only RAP BO based on a provided Database Table.
-2. Enable Analytical Table capabilities for the exposed BO (by providing links to the official documentation on the SAP Help Portal).
+2. Enable Analytical Table capabilities for the exposed BO (see link to the official documentation on the SAP Help Portal).
 
 ### Prerequisites
 
