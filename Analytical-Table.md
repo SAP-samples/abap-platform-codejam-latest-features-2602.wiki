@@ -82,7 +82,7 @@ This guide explains the steps required to...
       ```
       </details>
 
-   2.2. A consumption view / projection view
+   2.2. A projection view
 
       Based on your interface view, create a projection view. You can adhere to the following naming convention
       for this artifact: `Z###C_TRVL_AT`. Adapt your code similar to the following:
