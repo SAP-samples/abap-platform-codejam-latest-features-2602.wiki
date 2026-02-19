@@ -1,6 +1,7 @@
 ## Feature Overview
 
 Cross-BO draft enablement allows to edit multiple related business objects and the use of _Draft Scope_ ensures consistency across related draft instances at the same time. The dependent draft BO does not orchestrate its own draft actions, instead all draft operations are delegated to the principal draft BO. When an instance of the principal (independent) draft BO is set to edit mode and thus set to draft, all related instances of the dependent draft BO are set to draft as well. The activation of the draft instances from the principal is also effective for all related dependent instances.
+ADD SCREENSHOT HERE
 This guide gives you instructions on how to create a Cross-BO Scenario with _Draft Scope_ enablement.
 
 >#### :bulb:  Development Effort: **M**  :bulb:
