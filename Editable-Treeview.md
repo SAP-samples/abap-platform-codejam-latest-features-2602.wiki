@@ -75,7 +75,7 @@ Now follow the guide for [Developing Apps with Hierarchical Data Structure with 
 ***
 
 ## Feature Enhancement Ideas
-You can also create a RAP Service with the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST) and add hierarchical relationships to the data model and the treeview-specific behavior to the existing UI service. Be aware that the generator always created UUID-field as keys and that this might lead to difficulties setting up the hierarchy. 
+You can also create a RAP Service with the [OData UI Service from Scratch Wizard](https://help.sap.com/docs/abap-cloud/abap-rap/odata-ui-service-from-scratch?ai=true&locale=en-US&version=LATEST) and add hierarchical relationships to the data model and the treeview-specific behavior to the existing UI service. Be aware that the generator always creates UUID-field as keys and that this might lead to difficulties setting up the hierarchy. 
 
 ## Feedback
 - We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
