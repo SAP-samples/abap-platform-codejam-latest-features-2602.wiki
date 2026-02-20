@@ -41,7 +41,7 @@ If you get stuck or need a reference point, you may refer to this simple Referen
 > [!IMPORTANT]  
 > For organization purposes, please use the pre-generated feature-specific package for Recommendations in AI5: `ZDEVELOPER_RECOMM_###`
 
-Generate your UI Service using the OData UI Service wizard. The goal is to:
+Generate your UI Service using the OData UI Service from scratch wizard. The goal is to:
 - generate a draft-enabled RAP BO,
 - and expose it as an OData V4 UI Service.
 
